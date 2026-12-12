@@ -1,5 +1,5 @@
 {
-  "database_path": "C:\\Users\\shash\\Desktop\\Archive\\vectordb_project\\karyabidhi_vectordb_project\\chroma_db",
+  "database_path": "/Users/shash/Desktop/Archive/vectordb_project/karyabidhi_vectordb_project/chroma_db",
   "collection": "nirdeshika_chunks",
   "collection_count": 142,
   "embedding_model": "BAAI/bge-m3",
@@ -24,7 +24,7 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_८",
-          "score": 0.3845314383506775
+          "score": 0.38453155755996704
         },
         {
           "chunk_id": "karya_ch5_१३_२",
@@ -36,11 +36,11 @@
         },
         {
           "chunk_id": "karya_ch5_१३",
-          "score": 0.4169806241989136
+          "score": 0.4169807434082031
         },
         {
           "chunk_id": "karya_ch2_८_२",
-          "score": 0.4224398732185364
+          "score": 0.42244070768356323
         }
       ],
       "confusing_siblings_found": [],
@@ -49,7 +49,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_८",
           "chunk_id": "karya_ch2_८",
-          "distance": 0.3845314383506775,
+          "distance": 0.38453155755996704,
           "title": "विभागमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -88,7 +88,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१३",
           "chunk_id": "karya_ch5_१३",
-          "distance": 0.4169806241989136,
+          "distance": 0.4169807434082031,
           "title": "कार्यालयहरूमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -101,7 +101,7 @@
           "rank": 5,
           "chroma_id": "karya_ch2_८_२",
           "chunk_id": "karya_ch2_८_२",
-          "distance": 0.4224398732185364,
+          "distance": 0.42244070768356323,
           "title": "निर्देशक (जनशक्ति व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -123,23 +123,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.22882509231567383
+          "score": 0.22882455587387085
         },
         {
           "chunk_id": "karya_ch5_१४_५_ग",
-          "score": 0.2754204273223877
+          "score": 0.27542048692703247
         },
         {
           "chunk_id": "karya_ch4_१२_२०",
-          "score": 0.2960793375968933
+          "score": 0.29607874155044556
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.3109924793243408
+          "score": 0.3109932541847229
         },
         {
           "chunk_id": "karya_ch3_११",
-          "score": 0.3254992961883545
+          "score": 0.32549989223480225
         }
       ],
       "confusing_siblings_found": [],
@@ -148,7 +148,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.22882509231567383,
+          "distance": 0.22882455587387085,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -161,7 +161,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_५_ग",
           "chunk_id": "karya_ch5_१४_५_ग",
-          "distance": 0.2754204273223877,
+          "distance": 0.27542048692703247,
           "title": "सवारी चालक अनुमतिपत्र नवीकरण तथा प्रतिलिपि",
           "chapter": 5,
           "clause_number": "१४",
@@ -174,7 +174,7 @@
           "rank": 3,
           "chroma_id": "karya_ch4_१२_२०",
           "chunk_id": "karya_ch4_१२_२०",
-          "distance": 0.2960793375968933,
+          "distance": 0.29607874155044556,
           "title": "चालक अनुमतिपत्रको प्रतिलिपि दिने",
           "chapter": 4,
           "clause_number": "१२",
@@ -187,7 +187,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.3109924793243408,
+          "distance": 0.3109932541847229,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -200,7 +200,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११",
           "chunk_id": "karya_ch3_११",
-          "distance": 0.3254992961883545,
+          "distance": 0.32549989223480225,
           "title": "यातायात व्यवस्था कार्यालय, सवारी र मोटरसाइकलबाट हुने कार्य र उक्त कार्यसम्पादन गर्ने कार्यविधि",
           "chapter": 3,
           "clause_number": "११",
@@ -222,19 +222,19 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१५",
-          "score": 0.2996540665626526
+          "score": 0.29965418577194214
         },
         {
           "chunk_id": "karya_ch2_१०",
-          "score": 0.3326667547225952
+          "score": 0.33266663551330566
         },
         {
           "chunk_id": "karya_ch5_१५_१",
-          "score": 0.3665090799331665
+          "score": 0.3665093183517456
         },
         {
           "chunk_id": "karya_ch5_१५_१_क",
-          "score": 0.3677794337272644
+          "score": 0.3677799105644226
         },
         {
           "chunk_id": "karya_ch2_९_१५",
@@ -247,7 +247,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१५",
           "chunk_id": "karya_ch5_१५",
-          "distance": 0.2996540665626526,
+          "distance": 0.29965418577194214,
           "title": "कार्यालयको अभिलेख व्यवस्थापन",
           "chapter": 5,
           "clause_number": "१५",
@@ -260,7 +260,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_१०",
           "chunk_id": "karya_ch2_१०",
-          "distance": 0.3326667547225952,
+          "distance": 0.33266663551330566,
           "title": "विभागको अभिलेख व्यवस्थापन",
           "chapter": 2,
           "clause_number": "१०",
@@ -273,7 +273,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१५_१",
           "chunk_id": "karya_ch5_१५_१",
-          "distance": 0.3665090799331665,
+          "distance": 0.3665093183517456,
           "title": "कार्यालयहरुको अभिलेख जिम्मेवारीको विवरण",
           "chapter": 5,
           "clause_number": "१५",
@@ -286,7 +286,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१५_१_क",
           "chunk_id": "karya_ch5_१५_१_क",
-          "distance": 0.3677794337272644,
+          "distance": 0.3677799105644226,
           "title": "कार्यालय प्रमुखको जिम्मामा रहनुपर्ने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -321,7 +321,7 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_८",
-          "score": 0.31621479988098145
+          "score": 0.3162148594856262
         },
         {
           "chunk_id": "karya_ch2_१०",
@@ -329,15 +329,15 @@
         },
         {
           "chunk_id": "karya_ch5_१३_२",
-          "score": 0.37314289808273315
+          "score": 0.37314271926879883
         },
         {
           "chunk_id": "karya_ch5_१३",
-          "score": 0.3785231113433838
+          "score": 0.37852346897125244
         },
         {
           "chunk_id": "karya_ch2_८_२",
-          "score": 0.39074355363845825
+          "score": 0.39074379205703735
         }
       ],
       "confusing_siblings_found": [],
@@ -346,7 +346,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_८",
           "chunk_id": "karya_ch2_८",
-          "distance": 0.31621479988098145,
+          "distance": 0.3162148594856262,
           "title": "विभागमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -372,7 +372,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१३_२",
           "chunk_id": "karya_ch5_१३_२",
-          "distance": 0.37314289808273315,
+          "distance": 0.37314271926879883,
           "title": "कार्यालयमा कार्यरत शाखा अधिकृतको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -385,7 +385,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१३",
           "chunk_id": "karya_ch5_१३",
-          "distance": 0.3785231113433838,
+          "distance": 0.37852346897125244,
           "title": "कार्यालयहरूमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -398,7 +398,7 @@
           "rank": 5,
           "chroma_id": "karya_ch2_८_२",
           "chunk_id": "karya_ch2_८_२",
-          "distance": 0.39074355363845825,
+          "distance": 0.39074379205703735,
           "title": "निर्देशक (जनशक्ति व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -420,23 +420,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_८_१",
-          "score": 0.28453969955444336
+          "score": 0.28453952074050903
         },
         {
           "chunk_id": "karya_ch2_८",
-          "score": 0.42486822605133057
+          "score": 0.4248685836791992
         },
         {
           "chunk_id": "karya_ch2_८_२",
-          "score": 0.43037593364715576
+          "score": 0.4303760528564453
         },
         {
           "chunk_id": "karya_ch2_८_४",
-          "score": 0.4470752477645874
+          "score": 0.4470747709274292
         },
         {
           "chunk_id": "karya_ch2_८_५",
-          "score": 0.45120763778686523
+          "score": 0.4512072801589966
         }
       ],
       "confusing_siblings_found": [],
@@ -445,7 +445,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_८_१",
           "chunk_id": "karya_ch2_८_१",
-          "distance": 0.28453969955444336,
+          "distance": 0.28453952074050903,
           "title": "महानिर्देशकको जिम्मेवारी :",
           "chapter": 2,
           "clause_number": "८",
@@ -458,7 +458,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_८",
           "chunk_id": "karya_ch2_८",
-          "distance": 0.42486822605133057,
+          "distance": 0.4248685836791992,
           "title": "विभागमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -471,7 +471,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_८_२",
           "chunk_id": "karya_ch2_८_२",
-          "distance": 0.43037593364715576,
+          "distance": 0.4303760528564453,
           "title": "निर्देशक (जनशक्ति व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -484,7 +484,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_८_४",
           "chunk_id": "karya_ch2_८_४",
-          "distance": 0.4470752477645874,
+          "distance": 0.4470747709274292,
           "title": "निर्देशक (सवारी तथा सवारी चालक नियमन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -497,7 +497,7 @@
           "rank": 5,
           "chroma_id": "karya_ch2_८_५",
           "chunk_id": "karya_ch2_८_५",
-          "distance": 0.45120763778686523,
+          "distance": 0.4512072801589966,
           "title": "निर्देशक (योजना, कार्यक्रम अनुगमन तथा सूचना प्रविधि शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -519,7 +519,7 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_८_२",
-          "score": 0.3078572154045105
+          "score": 0.3078574538230896
         },
         {
           "chunk_id": "karya_ch2_८",
@@ -527,15 +527,15 @@
         },
         {
           "chunk_id": "karya_ch2_८_५",
-          "score": 0.40728580951690674
+          "score": 0.40728652477264404
         },
         {
           "chunk_id": "karya_ch2_८_४",
-          "score": 0.41031789779663086
+          "score": 0.4103180766105652
         },
         {
           "chunk_id": "karya_ch2_८_३",
-          "score": 0.4163441061973572
+          "score": 0.4163448214530945
         }
       ],
       "confusing_siblings_found": [],
@@ -544,7 +544,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_८_२",
           "chunk_id": "karya_ch2_८_२",
-          "distance": 0.3078572154045105,
+          "distance": 0.3078574538230896,
           "title": "निर्देशक (जनशक्ति व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -570,7 +570,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_८_५",
           "chunk_id": "karya_ch2_८_५",
-          "distance": 0.40728580951690674,
+          "distance": 0.40728652477264404,
           "title": "निर्देशक (योजना, कार्यक्रम अनुगमन तथा सूचना प्रविधि शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -583,7 +583,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_८_४",
           "chunk_id": "karya_ch2_८_४",
-          "distance": 0.41031789779663086,
+          "distance": 0.4103180766105652,
           "title": "निर्देशक (सवारी तथा सवारी चालक नियमन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -596,7 +596,7 @@
           "rank": 5,
           "chroma_id": "karya_ch2_८_३",
           "chunk_id": "karya_ch2_८_३",
-          "distance": 0.4163441061973572,
+          "distance": 0.4163448214530945,
           "title": "निर्देशक (प्रा.) (सवारी दर्ता, वर्कसप र सवारी परीक्षण व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -618,23 +618,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_८_३",
-          "score": 0.26399433612823486
+          "score": 0.2639942765235901
         },
         {
           "chunk_id": "karya_ch2_८_४",
-          "score": 0.32719409465789795
+          "score": 0.32719337940216064
         },
         {
           "chunk_id": "karya_ch2_८",
-          "score": 0.3347046375274658
+          "score": 0.3347044587135315
         },
         {
           "chunk_id": "karya_ch5_१३_३",
-          "score": 0.3775929808616638
+          "score": 0.3775922656059265
         },
         {
           "chunk_id": "karya_ch5_१३",
-          "score": 0.39312243461608887
+          "score": 0.3931226134300232
         }
       ],
       "confusing_siblings_found": [],
@@ -643,7 +643,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_८_३",
           "chunk_id": "karya_ch2_८_३",
-          "distance": 0.26399433612823486,
+          "distance": 0.2639942765235901,
           "title": "निर्देशक (प्रा.) (सवारी दर्ता, वर्कसप र सवारी परीक्षण व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -656,7 +656,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_८_४",
           "chunk_id": "karya_ch2_८_४",
-          "distance": 0.32719409465789795,
+          "distance": 0.32719337940216064,
           "title": "निर्देशक (सवारी तथा सवारी चालक नियमन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -669,7 +669,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_८",
           "chunk_id": "karya_ch2_८",
-          "distance": 0.3347046375274658,
+          "distance": 0.3347044587135315,
           "title": "विभागमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -682,7 +682,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१३_३",
           "chunk_id": "karya_ch5_१३_३",
-          "distance": 0.3775929808616638,
+          "distance": 0.3775922656059265,
           "title": "सवारी दर्ता तथा नामसारी शाखामा कार्यरत फाँटवालाको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -695,7 +695,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१३",
           "chunk_id": "karya_ch5_१३",
-          "distance": 0.39312243461608887,
+          "distance": 0.3931226134300232,
           "title": "कार्यालयहरूमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -717,11 +717,11 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_८_४",
-          "score": 0.23455536365509033
+          "score": 0.234555184841156
         },
         {
           "chunk_id": "karya_ch2_८_३",
-          "score": 0.3149692416191101
+          "score": 0.3149694800376892
         },
         {
           "chunk_id": "karya_ch2_८",
@@ -729,11 +729,11 @@
         },
         {
           "chunk_id": "karya_ch5_१३",
-          "score": 0.37722450494766235
+          "score": 0.377224862575531
         },
         {
           "chunk_id": "karya_ch5_१३_३",
-          "score": 0.41639530658721924
+          "score": 0.41639554500579834
         }
       ],
       "confusing_siblings_found": [],
@@ -742,7 +742,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_८_४",
           "chunk_id": "karya_ch2_८_४",
-          "distance": 0.23455536365509033,
+          "distance": 0.234555184841156,
           "title": "निर्देशक (सवारी तथा सवारी चालक नियमन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -755,7 +755,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_८_३",
           "chunk_id": "karya_ch2_८_३",
-          "distance": 0.3149692416191101,
+          "distance": 0.3149694800376892,
           "title": "निर्देशक (प्रा.) (सवारी दर्ता, वर्कसप र सवारी परीक्षण व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -781,7 +781,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१३",
           "chunk_id": "karya_ch5_१३",
-          "distance": 0.37722450494766235,
+          "distance": 0.377224862575531,
           "title": "कार्यालयहरूमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -794,7 +794,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१३_३",
           "chunk_id": "karya_ch5_१३_३",
-          "distance": 0.41639530658721924,
+          "distance": 0.41639554500579834,
           "title": "सवारी दर्ता तथा नामसारी शाखामा कार्यरत फाँटवालाको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -816,23 +816,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.2742311954498291
+          "score": 0.2742310166358948
         },
         {
           "chunk_id": "karya_ch5_१४_५_क",
-          "score": 0.3549853563308716
+          "score": 0.3549851179122925
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.3644287586212158
+          "score": 0.36442941427230835
         },
         {
           "chunk_id": "karya_ch4_१२_१७",
-          "score": 0.3780619502067566
+          "score": 0.3780621290206909
         },
         {
           "chunk_id": "karya_ch5_१४_५_ग",
-          "score": 0.3882530927658081
+          "score": 0.3882525563240051
         }
       ],
       "confusing_siblings_found": [],
@@ -841,7 +841,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.2742311954498291,
+          "distance": 0.2742310166358948,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -854,7 +854,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_५_क",
           "chunk_id": "karya_ch5_१४_५_क",
-          "distance": 0.3549853563308716,
+          "distance": 0.3549851179122925,
           "title": "नयाँ सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -867,7 +867,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.3644287586212158,
+          "distance": 0.36442941427230835,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -880,7 +880,7 @@
           "rank": 4,
           "chroma_id": "karya_ch4_१२_१७",
           "chunk_id": "karya_ch4_१२_१७",
-          "distance": 0.3780619502067566,
+          "distance": 0.3780621290206909,
           "title": "चालक अनुमतिपत्रको नवीकरण",
           "chapter": 4,
           "clause_number": "१२",
@@ -893,7 +893,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_५_ग",
           "chunk_id": "karya_ch5_१४_५_ग",
-          "distance": 0.3882530927658081,
+          "distance": 0.3882525563240051,
           "title": "सवारी चालक अनुमतिपत्र नवीकरण तथा प्रतिलिपि",
           "chapter": 5,
           "clause_number": "१४",
@@ -915,23 +915,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.2825872302055359
+          "score": 0.2825877070426941
         },
         {
           "chunk_id": "karya_ch5_१४_५_ख",
-          "score": 0.3053209185600281
+          "score": 0.3053205609321594
         },
         {
           "chunk_id": "karya_ch5_१४_५_क",
-          "score": 0.3912425637245178
+          "score": 0.39124244451522827
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.39539748430252075
+          "score": 0.3953975439071655
         },
         {
           "chunk_id": "karya_ch3_११_१_१",
-          "score": 0.3954145312309265
+          "score": 0.3954145908355713
         }
       ],
       "confusing_siblings_found": [],
@@ -940,7 +940,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.2825872302055359,
+          "distance": 0.2825877070426941,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -953,7 +953,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_५_ख",
           "chunk_id": "karya_ch5_१४_५_ख",
-          "distance": 0.3053209185600281,
+          "distance": 0.3053205609321594,
           "title": "सवारी चालक अनुमतिपत्रमा वर्ग थप गर्ने",
           "chapter": 5,
           "clause_number": "१४",
@@ -966,7 +966,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_५_क",
           "chunk_id": "karya_ch5_१४_५_क",
-          "distance": 0.3912425637245178,
+          "distance": 0.39124244451522827,
           "title": "नयाँ सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -979,7 +979,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.39539748430252075,
+          "distance": 0.3953975439071655,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -992,7 +992,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_१_१",
           "chunk_id": "karya_ch3_११_१_१",
-          "distance": 0.3954145312309265,
+          "distance": 0.3954145908355713,
           "title": "नयाँ सवारी दर्ता गर्दा अवलम्बन गर्नुपर्ने प्रक्रिया",
           "chapter": 3,
           "clause_number": "११",
@@ -1014,23 +1014,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.2881664037704468
+          "score": 0.28816574811935425
         },
         {
           "chunk_id": "karya_ch4_१२_१७",
-          "score": 0.30088698863983154
+          "score": 0.3008868098258972
         },
         {
           "chunk_id": "karya_ch5_१४_५_ग",
-          "score": 0.33567214012145996
+          "score": 0.3356720805168152
         },
         {
           "chunk_id": "karya_ch2_९_१०",
-          "score": 0.37149471044540405
+          "score": 0.371493935585022
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.38584524393081665
+          "score": 0.38584446907043457
         }
       ],
       "confusing_siblings_found": [],
@@ -1039,7 +1039,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.2881664037704468,
+          "distance": 0.28816574811935425,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -1052,7 +1052,7 @@
           "rank": 2,
           "chroma_id": "karya_ch4_१२_१७",
           "chunk_id": "karya_ch4_१२_१७",
-          "distance": 0.30088698863983154,
+          "distance": 0.3008868098258972,
           "title": "चालक अनुमतिपत्रको नवीकरण",
           "chapter": 4,
           "clause_number": "१२",
@@ -1065,7 +1065,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_५_ग",
           "chunk_id": "karya_ch5_१४_५_ग",
-          "distance": 0.33567214012145996,
+          "distance": 0.3356720805168152,
           "title": "सवारी चालक अनुमतिपत्र नवीकरण तथा प्रतिलिपि",
           "chapter": 5,
           "clause_number": "१४",
@@ -1078,7 +1078,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_९_१०",
           "chunk_id": "karya_ch2_९_१०",
-          "distance": 0.37149471044540405,
+          "distance": 0.371493935585022,
           "title": "सवारी चालक प्रशिक्षण केन्द्रको नवीकरणसम्बन्धी कार्यविधि",
           "chapter": 2,
           "clause_number": "९",
@@ -1091,7 +1091,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.38584524393081665,
+          "distance": 0.38584446907043457,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -1113,23 +1113,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.28895360231399536
+          "score": 0.28895336389541626
         },
         {
           "chunk_id": "karya_ch4_१२_२०",
-          "score": 0.33855628967285156
+          "score": 0.3385564088821411
         },
         {
           "chunk_id": "karya_ch5_१४_५_ग",
-          "score": 0.34041261672973633
+          "score": 0.34041208028793335
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.3748093247413635
+          "score": 0.3748095631599426
         },
         {
           "chunk_id": "karya_ch5_१४_१_घ",
-          "score": 0.3825414776802063
+          "score": 0.382541298866272
         }
       ],
       "confusing_siblings_found": [],
@@ -1138,7 +1138,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.28895360231399536,
+          "distance": 0.28895336389541626,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -1151,7 +1151,7 @@
           "rank": 2,
           "chroma_id": "karya_ch4_१२_२०",
           "chunk_id": "karya_ch4_१२_२०",
-          "distance": 0.33855628967285156,
+          "distance": 0.3385564088821411,
           "title": "चालक अनुमतिपत्रको प्रतिलिपि दिने",
           "chapter": 4,
           "clause_number": "१२",
@@ -1164,7 +1164,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_५_ग",
           "chunk_id": "karya_ch5_१४_५_ग",
-          "distance": 0.34041261672973633,
+          "distance": 0.34041208028793335,
           "title": "सवारी चालक अनुमतिपत्र नवीकरण तथा प्रतिलिपि",
           "chapter": 5,
           "clause_number": "१४",
@@ -1177,7 +1177,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.3748093247413635,
+          "distance": 0.3748095631599426,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -1190,7 +1190,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_१_घ",
           "chunk_id": "karya_ch5_१४_१_घ",
-          "distance": 0.3825414776802063,
+          "distance": 0.382541298866272,
           "title": "सवारी दर्ता प्रमाणपत्रको प्रतिलिपि",
           "chapter": 5,
           "clause_number": "१४",
@@ -1216,19 +1216,19 @@
         },
         {
           "chunk_id": "karya_ch3_११_१_६",
-          "score": 0.3559741973876953
+          "score": 0.35597431659698486
         },
         {
           "chunk_id": "karya_ch3_११_१_३",
-          "score": 0.3583698272705078
+          "score": 0.35837018489837646
         },
         {
           "chunk_id": "karya_ch5_१४_१",
-          "score": 0.3615304231643677
+          "score": 0.3615303635597229
         },
         {
           "chunk_id": "karya_ch5_१४_१_ग",
-          "score": 0.37628835439682007
+          "score": 0.37628889083862305
         }
       ],
       "confusing_siblings_found": [],
@@ -1250,7 +1250,7 @@
           "rank": 2,
           "chroma_id": "karya_ch3_११_१_६",
           "chunk_id": "karya_ch3_११_१_६",
-          "distance": 0.3559741973876953,
+          "distance": 0.35597431659698486,
           "title": "पुन दर्ता गर्दा अवलम्बन गर्नुपर्ने प्रक्रिया",
           "chapter": 3,
           "clause_number": "११",
@@ -1263,7 +1263,7 @@
           "rank": 3,
           "chroma_id": "karya_ch3_११_१_३",
           "chunk_id": "karya_ch3_११_१_३",
-          "distance": 0.3583698272705078,
+          "distance": 0.35837018489837646,
           "title": "सरुवा दर्ता गर्दा अवलम्बन गर्नुपर्ने प्रक्रिया",
           "chapter": 3,
           "clause_number": "११",
@@ -1276,7 +1276,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४_१",
           "chunk_id": "karya_ch5_१४_१",
-          "distance": 0.3615304231643677,
+          "distance": 0.3615303635597229,
           "title": "सवारी दर्ता फाँट",
           "chapter": 5,
           "clause_number": "१४",
@@ -1289,7 +1289,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_१_ग",
           "chunk_id": "karya_ch5_१४_१_ग",
-          "distance": 0.37628835439682007,
+          "distance": 0.37628889083862305,
           "title": "सवारी दर्ता प्रमाणपत्र नवीकरण",
           "chapter": 5,
           "clause_number": "१४",
@@ -1311,23 +1311,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_१_ख",
-          "score": 0.3088557720184326
+          "score": 0.30885523557662964
         },
         {
           "chunk_id": "karya_ch3_११_१_८",
-          "score": 0.31776851415634155
+          "score": 0.31776881217956543
         },
         {
           "chunk_id": "karya_ch3_११_७",
-          "score": 0.3743063807487488
+          "score": 0.3743058443069458
         },
         {
           "chunk_id": "karya_ch5_१४_१",
-          "score": 0.3989371657371521
+          "score": 0.39893651008605957
         },
         {
           "chunk_id": "karya_ch3_११_१_३",
-          "score": 0.4028691053390503
+          "score": 0.40286874771118164
         }
       ],
       "confusing_siblings_found": [],
@@ -1336,7 +1336,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_१_ख",
           "chunk_id": "karya_ch5_१४_१_ख",
-          "distance": 0.3088557720184326,
+          "distance": 0.30885523557662964,
           "title": "सवारी नामसारी",
           "chapter": 5,
           "clause_number": "१४",
@@ -1349,7 +1349,7 @@
           "rank": 2,
           "chroma_id": "karya_ch3_११_१_८",
           "chunk_id": "karya_ch3_११_१_८",
-          "distance": 0.31776851415634155,
+          "distance": 0.31776881217956543,
           "title": "सवारी नामसारी गर्दा अवलम्बनगर्नुपर्ने विषयहरू",
           "chapter": 3,
           "clause_number": "११",
@@ -1362,7 +1362,7 @@
           "rank": 3,
           "chroma_id": "karya_ch3_११_७",
           "chunk_id": "karya_ch3_११_७",
-          "distance": 0.3743063807487488,
+          "distance": 0.3743058443069458,
           "title": "बाटो इजाजतपत्र नामसारी गर्नका लागि आवश्यक विषय",
           "chapter": 3,
           "clause_number": "११",
@@ -1375,7 +1375,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४_१",
           "chunk_id": "karya_ch5_१४_१",
-          "distance": 0.3989371657371521,
+          "distance": 0.39893651008605957,
           "title": "सवारी दर्ता फाँट",
           "chapter": 5,
           "clause_number": "१४",
@@ -1388,7 +1388,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_१_३",
           "chunk_id": "karya_ch3_११_१_३",
-          "distance": 0.4028691053390503,
+          "distance": 0.40286874771118164,
           "title": "सरुवा दर्ता गर्दा अवलम्बन गर्नुपर्ने प्रक्रिया",
           "chapter": 3,
           "clause_number": "११",
@@ -1410,23 +1410,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_१_ग",
-          "score": 0.2958899140357971
+          "score": 0.29589033126831055
         },
         {
           "chunk_id": "karya_ch3_११_१०",
-          "score": 0.32023489475250244
+          "score": 0.32023555040359497
         },
         {
           "chunk_id": "karya_ch5_१४_१",
-          "score": 0.34588342905044556
+          "score": 0.34588372707366943
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.36090558767318726
+          "score": 0.36090511083602905
         },
         {
           "chunk_id": "karya_ch4_१२_१७",
-          "score": 0.36634528636932373
+          "score": 0.3663455843925476
         }
       ],
       "confusing_siblings_found": [],
@@ -1435,7 +1435,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_१_ग",
           "chunk_id": "karya_ch5_१४_१_ग",
-          "distance": 0.2958899140357971,
+          "distance": 0.29589033126831055,
           "title": "सवारी दर्ता प्रमाणपत्र नवीकरण",
           "chapter": 5,
           "clause_number": "१४",
@@ -1448,7 +1448,7 @@
           "rank": 2,
           "chroma_id": "karya_ch3_११_१०",
           "chunk_id": "karya_ch3_११_१०",
-          "distance": 0.32023489475250244,
+          "distance": 0.32023555040359497,
           "title": "सवारी दर्ता प्रमाणपत्रको नवीकरणका लागि पेस गर्नुपर्ने कागजात",
           "chapter": 3,
           "clause_number": "११",
@@ -1461,7 +1461,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_१",
           "chunk_id": "karya_ch5_१४_१",
-          "distance": 0.34588342905044556,
+          "distance": 0.34588372707366943,
           "title": "सवारी दर्ता फाँट",
           "chapter": 5,
           "clause_number": "१४",
@@ -1474,7 +1474,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.36090558767318726,
+          "distance": 0.36090511083602905,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -1487,7 +1487,7 @@
           "rank": 5,
           "chroma_id": "karya_ch4_१२_१७",
           "chunk_id": "karya_ch4_१२_१७",
-          "distance": 0.36634528636932373,
+          "distance": 0.3663455843925476,
           "title": "चालक अनुमतिपत्रको नवीकरण",
           "chapter": 4,
           "clause_number": "१२",
@@ -1509,23 +1509,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch3_११_२",
-          "score": 0.3231778144836426
+          "score": 0.3231777548789978
         },
         {
           "chunk_id": "karya_ch5_१४_२",
-          "score": 0.33288276195526123
+          "score": 0.3328828811645508
         },
         {
           "chunk_id": "karya_ch5_१४_२_क",
-          "score": 0.3408091068267822
+          "score": 0.3408085107803345
         },
         {
           "chunk_id": "karya_ch5_१४_२_ख",
-          "score": 0.39659106731414795
+          "score": 0.3965908885002136
         },
         {
           "chunk_id": "karya_ch3_११",
-          "score": 0.40859878063201904
+          "score": 0.4085979461669922
         }
       ],
       "confusing_siblings_found": [],
@@ -1534,7 +1534,7 @@
           "rank": 1,
           "chroma_id": "karya_ch3_११_२",
           "chunk_id": "karya_ch3_११_२",
-          "distance": 0.3231778144836426,
+          "distance": 0.3231777548789978,
           "title": "जाँचपास (प्राविधिक निरीक्षण/परीक्षण)",
           "chapter": 3,
           "clause_number": "११",
@@ -1547,7 +1547,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_२",
           "chunk_id": "karya_ch5_१४_२",
-          "distance": 0.33288276195526123,
+          "distance": 0.3328828811645508,
           "title": "सवारीको जाँचपास (प्राविधिक परीक्षण)",
           "chapter": 5,
           "clause_number": "१४",
@@ -1560,7 +1560,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_२_क",
           "chunk_id": "karya_ch5_१४_२_क",
-          "distance": 0.3408091068267822,
+          "distance": 0.3408085107803345,
           "title": "सवारीको जाँचपास",
           "chapter": 5,
           "clause_number": "१४",
@@ -1573,7 +1573,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४_२_ख",
           "chunk_id": "karya_ch5_१४_२_ख",
-          "distance": 0.39659106731414795,
+          "distance": 0.3965908885002136,
           "title": "सवारीको जाँचपासको प्रतिलिपि",
           "chapter": 5,
           "clause_number": "१४",
@@ -1586,7 +1586,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११",
           "chunk_id": "karya_ch3_११",
-          "distance": 0.40859878063201904,
+          "distance": 0.4085979461669922,
           "title": "यातायात व्यवस्था कार्यालय, सवारी र मोटरसाइकलबाट हुने कार्य र उक्त कार्यसम्पादन गर्ने कार्यविधि",
           "chapter": 3,
           "clause_number": "११",
@@ -1608,23 +1608,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_४",
-          "score": 0.2975844144821167
+          "score": 0.29758453369140625
         },
         {
           "chunk_id": "karya_ch5_१४_४_क",
-          "score": 0.3129282593727112
+          "score": 0.3129280209541321
         },
         {
           "chunk_id": "karya_ch3_११_४",
-          "score": 0.37337160110473633
+          "score": 0.37337154150009155
         },
         {
           "chunk_id": "karya_ch3_११_८",
-          "score": 0.3887365460395813
+          "score": 0.388736367225647
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.4002365469932556
+          "score": 0.4002363085746765
         }
       ],
       "confusing_siblings_found": [],
@@ -1633,7 +1633,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_४",
           "chunk_id": "karya_ch5_१४_४",
-          "distance": 0.2975844144821167,
+          "distance": 0.29758453369140625,
           "title": "बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -1646,7 +1646,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_४_क",
           "chunk_id": "karya_ch5_१४_४_क",
-          "distance": 0.3129282593727112,
+          "distance": 0.3129280209541321,
           "title": "नयाँ बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -1659,7 +1659,7 @@
           "rank": 3,
           "chroma_id": "karya_ch3_११_४",
           "chunk_id": "karya_ch3_११_४",
-          "distance": 0.37337160110473633,
+          "distance": 0.37337154150009155,
           "title": "बाटो इजाजतपत्र सम्बन्धमा",
           "chapter": 3,
           "clause_number": "११",
@@ -1672,7 +1672,7 @@
           "rank": 4,
           "chroma_id": "karya_ch3_११_८",
           "chunk_id": "karya_ch3_११_८",
-          "distance": 0.3887365460395813,
+          "distance": 0.388736367225647,
           "title": "बाटो इजाजतपत्र नवीकरण गर्नका लागि आवश्यक पर्ने कुराहरू",
           "chapter": 3,
           "clause_number": "११",
@@ -1685,7 +1685,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.4002365469932556,
+          "distance": 0.4002363085746765,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -1707,19 +1707,19 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१५_१_छ",
-          "score": 0.21381306648254395
+          "score": 0.21381312608718872
         },
         {
           "chunk_id": "karya_ch5_१३_७",
-          "score": 0.2368299961090088
+          "score": 0.2368294596672058
         },
         {
           "chunk_id": "karya_ch5_१३_४",
-          "score": 0.30205607414245605
+          "score": 0.3020557761192322
         },
         {
           "chunk_id": "karya_ch5_१५_१_ग",
-          "score": 0.3034619688987732
+          "score": 0.30346179008483887
         },
         {
           "chunk_id": "karya_ch5_१३_३",
@@ -1732,7 +1732,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१५_१_छ",
           "chunk_id": "karya_ch5_१५_१_छ",
-          "distance": 0.21381306648254395,
+          "distance": 0.21381312608718872,
           "title": "सवारी चालक अनुमतिपत्र शाखामा कार्यरत फाँटवालाको जिम्मामा रहने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -1745,7 +1745,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१३_७",
           "chunk_id": "karya_ch5_१३_७",
-          "distance": 0.2368299961090088,
+          "distance": 0.2368294596672058,
           "title": "चालक अनुमतिपत्र (लाइसेन्स) शाखामा कार्यरत फाँटवाला कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -1758,7 +1758,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१३_४",
           "chunk_id": "karya_ch5_१३_४",
-          "distance": 0.30205607414245605,
+          "distance": 0.3020557761192322,
           "title": "बाटो इजाजतपत्र शाखामा कार्यरत फाँटवालाको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -1771,7 +1771,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१५_१_ग",
           "chunk_id": "karya_ch5_१५_१_ग",
-          "distance": 0.3034619688987732,
+          "distance": 0.30346179008483887,
           "title": "सवारी दर्ता तथा नामसारी फाँटका फाँटवालाको जिम्मामा रहने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -1806,23 +1806,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.27206122875213623
+          "score": 0.2720615267753601
         },
         {
           "chunk_id": "karya_ch5_१४_५_क",
-          "score": 0.34277260303497314
+          "score": 0.34277284145355225
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.34459978342056274
+          "score": 0.34459948539733887
         },
         {
           "chunk_id": "karya_ch4_१२_१७",
-          "score": 0.3587493300437927
+          "score": 0.35874974727630615
         },
         {
           "chunk_id": "karya_ch4_१२",
-          "score": 0.36113107204437256
+          "score": 0.3611307144165039
         }
       ],
       "confusing_siblings_found": [],
@@ -1831,7 +1831,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.27206122875213623,
+          "distance": 0.2720615267753601,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -1844,7 +1844,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_५_क",
           "chunk_id": "karya_ch5_१४_५_क",
-          "distance": 0.34277260303497314,
+          "distance": 0.34277284145355225,
           "title": "नयाँ सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -1857,7 +1857,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.34459978342056274,
+          "distance": 0.34459948539733887,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -1870,7 +1870,7 @@
           "rank": 4,
           "chroma_id": "karya_ch4_१२_१७",
           "chunk_id": "karya_ch4_१२_१७",
-          "distance": 0.3587493300437927,
+          "distance": 0.35874974727630615,
           "title": "चालक अनुमतिपत्रको नवीकरण",
           "chapter": 4,
           "clause_number": "१२",
@@ -1883,7 +1883,7 @@
           "rank": 5,
           "chroma_id": "karya_ch4_१२",
           "chunk_id": "karya_ch4_१२",
-          "distance": 0.36113107204437256,
+          "distance": 0.3611307144165039,
           "title": "दरखास्त सङ्कलन र स्वीकृति",
           "chapter": 4,
           "clause_number": "१२",
@@ -1905,23 +1905,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_५_ख",
-          "score": 0.3044689893722534
+          "score": 0.3044695258140564
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.3107645511627197
+          "score": 0.3107646107673645
         },
         {
           "chunk_id": "karya_ch4_१२",
-          "score": 0.39683985710144043
+          "score": 0.39683961868286133
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.41875869035720825
+          "score": 0.41875898838043213
         },
         {
           "chunk_id": "karya_ch3_११_१_१",
-          "score": 0.42386168241500854
+          "score": 0.42386192083358765
         }
       ],
       "confusing_siblings_found": [],
@@ -1930,7 +1930,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_५_ख",
           "chunk_id": "karya_ch5_१४_५_ख",
-          "distance": 0.3044689893722534,
+          "distance": 0.3044695258140564,
           "title": "सवारी चालक अनुमतिपत्रमा वर्ग थप गर्ने",
           "chapter": 5,
           "clause_number": "१४",
@@ -1943,7 +1943,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.3107645511627197,
+          "distance": 0.3107646107673645,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -1956,7 +1956,7 @@
           "rank": 3,
           "chroma_id": "karya_ch4_१२",
           "chunk_id": "karya_ch4_१२",
-          "distance": 0.39683985710144043,
+          "distance": 0.39683961868286133,
           "title": "दरखास्त सङ्कलन र स्वीकृति",
           "chapter": 4,
           "clause_number": "१२",
@@ -1969,7 +1969,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.41875869035720825,
+          "distance": 0.41875898838043213,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -1982,7 +1982,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_१_१",
           "chunk_id": "karya_ch3_११_१_१",
-          "distance": 0.42386168241500854,
+          "distance": 0.42386192083358765,
           "title": "नयाँ सवारी दर्ता गर्दा अवलम्बन गर्नुपर्ने प्रक्रिया",
           "chapter": 3,
           "clause_number": "११",
@@ -2004,23 +2004,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch4_१२_१७",
-          "score": 0.2897372841835022
+          "score": 0.28973686695098877
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.2900856137275696
+          "score": 0.29008597135543823
         },
         {
           "chunk_id": "karya_ch5_१४_५_ग",
-          "score": 0.326086163520813
+          "score": 0.3260868191719055
         },
         {
           "chunk_id": "karya_ch2_९_१०",
-          "score": 0.3576536178588867
+          "score": 0.35765349864959717
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.3651297092437744
+          "score": 0.36512964963912964
         }
       ],
       "confusing_siblings_found": [],
@@ -2029,7 +2029,7 @@
           "rank": 1,
           "chroma_id": "karya_ch4_१२_१७",
           "chunk_id": "karya_ch4_१२_१७",
-          "distance": 0.2897372841835022,
+          "distance": 0.28973686695098877,
           "title": "चालक अनुमतिपत्रको नवीकरण",
           "chapter": 4,
           "clause_number": "१२",
@@ -2042,7 +2042,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.2900856137275696,
+          "distance": 0.29008597135543823,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -2055,7 +2055,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_५_ग",
           "chunk_id": "karya_ch5_१४_५_ग",
-          "distance": 0.326086163520813,
+          "distance": 0.3260868191719055,
           "title": "सवारी चालक अनुमतिपत्र नवीकरण तथा प्रतिलिपि",
           "chapter": 5,
           "clause_number": "१४",
@@ -2068,7 +2068,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_९_१०",
           "chunk_id": "karya_ch2_९_१०",
-          "distance": 0.3576536178588867,
+          "distance": 0.35765349864959717,
           "title": "सवारी चालक प्रशिक्षण केन्द्रको नवीकरणसम्बन्धी कार्यविधि",
           "chapter": 2,
           "clause_number": "९",
@@ -2081,7 +2081,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.3651297092437744,
+          "distance": 0.36512964963912964,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -2103,19 +2103,19 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_४",
-          "score": 0.299407958984375
+          "score": 0.299407422542572
         },
         {
           "chunk_id": "karya_ch5_१४_४_क",
-          "score": 0.32651495933532715
+          "score": 0.3265148997306824
         },
         {
           "chunk_id": "karya_ch3_११_४",
-          "score": 0.3933039903640747
+          "score": 0.3933040499687195
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.3967999219894409
+          "score": 0.3967997431755066
         },
         {
           "chunk_id": "karya_ch3_११_८",
@@ -2128,7 +2128,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_४",
           "chunk_id": "karya_ch5_१४_४",
-          "distance": 0.299407958984375,
+          "distance": 0.299407422542572,
           "title": "बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -2141,7 +2141,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_४_क",
           "chunk_id": "karya_ch5_१४_४_क",
-          "distance": 0.32651495933532715,
+          "distance": 0.3265148997306824,
           "title": "नयाँ बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -2154,7 +2154,7 @@
           "rank": 3,
           "chroma_id": "karya_ch3_११_४",
           "chunk_id": "karya_ch3_११_४",
-          "distance": 0.3933039903640747,
+          "distance": 0.3933040499687195,
           "title": "बाटो इजाजतपत्र सम्बन्धमा",
           "chapter": 3,
           "clause_number": "११",
@@ -2167,7 +2167,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.3967999219894409,
+          "distance": 0.3967997431755066,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -2202,23 +2202,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_१_घ",
-          "score": 0.29084718227386475
+          "score": 0.2908473014831543
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.3310309648513794
+          "score": 0.3310307264328003
         },
         {
           "chunk_id": "karya_ch5_१४_१",
-          "score": 0.3336472511291504
+          "score": 0.3336477279663086
         },
         {
           "chunk_id": "karya_ch3_११_९",
-          "score": 0.36104679107666016
+          "score": 0.36104631423950195
         },
         {
           "chunk_id": "karya_ch3_११_१०",
-          "score": 0.36451053619384766
+          "score": 0.36451011896133423
         }
       ],
       "confusing_siblings_found": [],
@@ -2227,7 +2227,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_१_घ",
           "chunk_id": "karya_ch5_१४_१_घ",
-          "distance": 0.29084718227386475,
+          "distance": 0.2908473014831543,
           "title": "सवारी दर्ता प्रमाणपत्रको प्रतिलिपि",
           "chapter": 5,
           "clause_number": "१४",
@@ -2240,7 +2240,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.3310309648513794,
+          "distance": 0.3310307264328003,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -2253,7 +2253,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_१",
           "chunk_id": "karya_ch5_१४_१",
-          "distance": 0.3336472511291504,
+          "distance": 0.3336477279663086,
           "title": "सवारी दर्ता फाँट",
           "chapter": 5,
           "clause_number": "१४",
@@ -2266,7 +2266,7 @@
           "rank": 4,
           "chroma_id": "karya_ch3_११_९",
           "chunk_id": "karya_ch3_११_९",
-          "distance": 0.36104679107666016,
+          "distance": 0.36104631423950195,
           "title": "प्रमाणपत्रहरूको प्रतिलिपिसम्बन्धी कार्यका लागि आवश्यक पर्ने कुराहरू",
           "chapter": 3,
           "clause_number": "११",
@@ -2279,7 +2279,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_१०",
           "chunk_id": "karya_ch3_११_१०",
-          "distance": 0.36451053619384766,
+          "distance": 0.36451011896133423,
           "title": "सवारी दर्ता प्रमाणपत्रको नवीकरणका लागि पेस गर्नुपर्ने कागजात",
           "chapter": 3,
           "clause_number": "११",
@@ -2301,23 +2301,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१५_१_क",
-          "score": 0.23597323894500732
+          "score": 0.2359732985496521
         },
         {
           "chunk_id": "karya_ch5_१५_१",
-          "score": 0.30421555042266846
+          "score": 0.30421602725982666
         },
         {
           "chunk_id": "karya_ch5_१५",
-          "score": 0.31650519371032715
+          "score": 0.31650495529174805
         },
         {
           "chunk_id": "karya_ch2_१०_४",
-          "score": 0.3239806890487671
+          "score": 0.32398051023483276
         },
         {
           "chunk_id": "karya_ch5_१३_१",
-          "score": 0.3258650302886963
+          "score": 0.3258652687072754
         }
       ],
       "confusing_siblings_found": [],
@@ -2326,7 +2326,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१५_१_क",
           "chunk_id": "karya_ch5_१५_१_क",
-          "distance": 0.23597323894500732,
+          "distance": 0.2359732985496521,
           "title": "कार्यालय प्रमुखको जिम्मामा रहनुपर्ने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -2339,7 +2339,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१५_१",
           "chunk_id": "karya_ch5_१५_१",
-          "distance": 0.30421555042266846,
+          "distance": 0.30421602725982666,
           "title": "कार्यालयहरुको अभिलेख जिम्मेवारीको विवरण",
           "chapter": 5,
           "clause_number": "१५",
@@ -2352,7 +2352,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१५",
           "chunk_id": "karya_ch5_१५",
-          "distance": 0.31650519371032715,
+          "distance": 0.31650495529174805,
           "title": "कार्यालयको अभिलेख व्यवस्थापन",
           "chapter": 5,
           "clause_number": "१५",
@@ -2365,7 +2365,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_१०_४",
           "chunk_id": "karya_ch2_१०_४",
-          "distance": 0.3239806890487671,
+          "distance": 0.32398051023483276,
           "title": "निर्देशक (सवारी) को जिम्मामा रहने कागजात",
           "chapter": 2,
           "clause_number": "१०",
@@ -2378,7 +2378,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१३_१",
           "chunk_id": "karya_ch5_१३_१",
-          "distance": 0.3258650302886963,
+          "distance": 0.3258652687072754,
           "title": "कार्यालय प्रमुखको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -2400,23 +2400,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१५",
-          "score": 0.30759119987487793
+          "score": 0.30759239196777344
         },
         {
           "chunk_id": "karya_ch4_१२_१६",
-          "score": 0.32092005014419556
+          "score": 0.3209202289581299
         },
         {
           "chunk_id": "karya_ch5_१५_१_छ",
-          "score": 0.3276018500328064
+          "score": 0.32760244607925415
         },
         {
           "chunk_id": "karya_ch5_१३_७",
-          "score": 0.35221928358078003
+          "score": 0.3522186875343323
         },
         {
           "chunk_id": "karya_ch5_१५_१",
-          "score": 0.3558429479598999
+          "score": 0.35584336519241333
         }
       ],
       "confusing_siblings_found": [],
@@ -2425,7 +2425,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१५",
           "chunk_id": "karya_ch5_१५",
-          "distance": 0.30759119987487793,
+          "distance": 0.30759239196777344,
           "title": "कार्यालयको अभिलेख व्यवस्थापन",
           "chapter": 5,
           "clause_number": "१५",
@@ -2438,7 +2438,7 @@
           "rank": 2,
           "chroma_id": "karya_ch4_१२_१६",
           "chunk_id": "karya_ch4_१२_१६",
-          "distance": 0.32092005014419556,
+          "distance": 0.3209202289581299,
           "title": "सवारी चालक अनुमतिपत्रको अभिलेख व्यवस्थापन",
           "chapter": 4,
           "clause_number": "१२",
@@ -2451,7 +2451,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१५_१_छ",
           "chunk_id": "karya_ch5_१५_१_छ",
-          "distance": 0.3276018500328064,
+          "distance": 0.32760244607925415,
           "title": "सवारी चालक अनुमतिपत्र शाखामा कार्यरत फाँटवालाको जिम्मामा रहने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -2464,7 +2464,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१३_७",
           "chunk_id": "karya_ch5_१३_७",
-          "distance": 0.35221928358078003,
+          "distance": 0.3522186875343323,
           "title": "चालक अनुमतिपत्र (लाइसेन्स) शाखामा कार्यरत फाँटवाला कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -2477,7 +2477,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१५_१",
           "chunk_id": "karya_ch5_१५_१",
-          "distance": 0.3558429479598999,
+          "distance": 0.35584336519241333,
           "title": "कार्यालयहरुको अभिलेख जिम्मेवारीको विवरण",
           "chapter": 5,
           "clause_number": "१५",
@@ -2499,15 +2499,15 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१६_१",
-          "score": 0.27284252643585205
+          "score": 0.2728419303894043
         },
         {
           "chunk_id": "karya_ch5_१६",
-          "score": 0.36585789918899536
+          "score": 0.36585748195648193
         },
         {
           "chunk_id": "karya_ch4_१२_२५",
-          "score": 0.4630427956581116
+          "score": 0.46304255723953247
         },
         {
           "chunk_id": "karya_ch5_१६_२",
@@ -2515,7 +2515,7 @@
         },
         {
           "chunk_id": "karya_ch5_१५_१_क",
-          "score": 0.4938092827796936
+          "score": 0.49380922317504883
         }
       ],
       "confusing_siblings_found": [],
@@ -2524,7 +2524,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१६_१",
           "chunk_id": "karya_ch5_१६_१",
-          "distance": 0.27284252643585205,
+          "distance": 0.2728419303894043,
           "title": "कहिल्यै नधुल्याई सुरक्षित राख्नुपर्ने कागजात",
           "chapter": 5,
           "clause_number": "१६",
@@ -2537,7 +2537,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१६",
           "chunk_id": "karya_ch5_१६",
-          "distance": 0.36585789918899536,
+          "distance": 0.36585748195648193,
           "title": "कागजात धुल्याउने सम्बन्धमा",
           "chapter": 5,
           "clause_number": "१६",
@@ -2550,7 +2550,7 @@
           "rank": 3,
           "chroma_id": "karya_ch4_१२_२५",
           "chunk_id": "karya_ch4_१२_२५",
-          "distance": 0.4630427956581116,
+          "distance": 0.46304255723953247,
           "title": "परीक्षाका कागजात सुरक्षित राख्नुपर्ने",
           "chapter": 4,
           "clause_number": "१२",
@@ -2576,7 +2576,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१५_१_क",
           "chunk_id": "karya_ch5_१५_१_क",
-          "distance": 0.4938092827796936,
+          "distance": 0.49380922317504883,
           "title": "कार्यालय प्रमुखको जिम्मामा रहनुपर्ने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -2598,23 +2598,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१६_२",
-          "score": 0.27257680892944336
+          "score": 0.2725772261619568
         },
         {
           "chunk_id": "karya_ch5_१६",
-          "score": 0.279751181602478
+          "score": 0.2797517776489258
         },
         {
           "chunk_id": "karya_ch5_१६_१",
-          "score": 0.45650041103363037
+          "score": 0.45649969577789307
         },
         {
           "chunk_id": "karya_ch4_१२_१८_१",
-          "score": 0.5375320911407471
+          "score": 0.5375323295593262
         },
         {
           "chunk_id": "karya_ch5_१५_१_क",
-          "score": 0.5381389260292053
+          "score": 0.5381386280059814
         }
       ],
       "confusing_siblings_found": [],
@@ -2623,7 +2623,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१६_२",
           "chunk_id": "karya_ch5_१६_२",
-          "distance": 0.27257680892944336,
+          "distance": 0.2725772261619568,
           "title": "सरकारी कागजात धुल्याउने नियमहरू, २०२७ को प्रक्रिया पुऱ्याई देहायका कागजात देहायको समय पश्चात् धुल्याउनु पर्नेछ",
           "chapter": 5,
           "clause_number": "१६",
@@ -2636,7 +2636,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१६",
           "chunk_id": "karya_ch5_१६",
-          "distance": 0.279751181602478,
+          "distance": 0.2797517776489258,
           "title": "कागजात धुल्याउने सम्बन्धमा",
           "chapter": 5,
           "clause_number": "१६",
@@ -2649,7 +2649,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१६_१",
           "chunk_id": "karya_ch5_१६_१",
-          "distance": 0.45650041103363037,
+          "distance": 0.45649969577789307,
           "title": "कहिल्यै नधुल्याई सुरक्षित राख्नुपर्ने कागजात",
           "chapter": 5,
           "clause_number": "१६",
@@ -2662,7 +2662,7 @@
           "rank": 4,
           "chroma_id": "karya_ch4_१२_१८_१",
           "chunk_id": "karya_ch4_१२_१८_१",
-          "distance": 0.5375320911407471,
+          "distance": 0.5375323295593262,
           "title": "नेपाली नागरिकका हकमा पेस गर्नुपर्ने कागजात:",
           "chapter": 4,
           "clause_number": "१२",
@@ -2675,7 +2675,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१५_१_क",
           "chunk_id": "karya_ch5_१५_१_क",
-          "distance": 0.5381389260292053,
+          "distance": 0.5381386280059814,
           "title": "कार्यालय प्रमुखको जिम्मामा रहनुपर्ने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -2697,23 +2697,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch1_१",
-          "score": 0.3633503317832947
+          "score": 0.3633502125740051
         },
         {
           "chunk_id": "karya_ch1_७",
-          "score": 0.4603661298751831
+          "score": 0.4603655934333801
         },
         {
           "chunk_id": "karya_ch1_२",
-          "score": 0.4622390866279602
+          "score": 0.46223926544189453
         },
         {
           "chunk_id": "karya_ch1_५",
-          "score": 0.47953540086746216
+          "score": 0.4795352816581726
         },
         {
           "chunk_id": "karya_ch2_९_१",
-          "score": 0.5081556439399719
+          "score": 0.5081557035446167
         }
       ],
       "confusing_siblings_found": [],
@@ -2722,7 +2722,7 @@
           "rank": 1,
           "chroma_id": "karya_ch1_१",
           "chunk_id": "karya_ch1_१",
-          "distance": 0.3633503317832947,
+          "distance": 0.3633502125740051,
           "title": "संक्षिप्त नाम र प्रारम्भ :",
           "chapter": 1,
           "clause_number": "१",
@@ -2735,7 +2735,7 @@
           "rank": 2,
           "chroma_id": "karya_ch1_७",
           "chunk_id": "karya_ch1_७",
-          "distance": 0.4603661298751831,
+          "distance": 0.4603655934333801,
           "title": "निर्देशिकाको पालना गर्नुपर्नेः",
           "chapter": 1,
           "clause_number": "७",
@@ -2748,7 +2748,7 @@
           "rank": 3,
           "chroma_id": "karya_ch1_२",
           "chunk_id": "karya_ch1_२",
-          "distance": 0.4622390866279602,
+          "distance": 0.46223926544189453,
           "title": "निर्देशिकाको प्रयोग :",
           "chapter": 1,
           "clause_number": "२",
@@ -2761,7 +2761,7 @@
           "rank": 4,
           "chroma_id": "karya_ch1_५",
           "chunk_id": "karya_ch1_५",
-          "distance": 0.47953540086746216,
+          "distance": 0.4795352816581726,
           "title": "बाझिएमा गर्ने :",
           "chapter": 1,
           "clause_number": "५",
@@ -2774,7 +2774,7 @@
           "rank": 5,
           "chroma_id": "karya_ch2_९_१",
           "chunk_id": "karya_ch2_९_१",
-          "distance": 0.5081556439399719,
+          "distance": 0.5081557035446167,
           "title": "बाटो निर्धारण/कायम गर्ने",
           "chapter": 2,
           "clause_number": "९",
@@ -2796,7 +2796,7 @@
       "top_results": [
         {
           "chunk_id": "karya_ch1_२",
-          "score": 0.33631759881973267
+          "score": 0.3363182544708252
         },
         {
           "chunk_id": "karya_ch1_७",
@@ -2804,15 +2804,15 @@
         },
         {
           "chunk_id": "karya_ch1_४",
-          "score": 0.4375656247138977
+          "score": 0.4375658631324768
         },
         {
           "chunk_id": "karya_ch1_१",
-          "score": 0.43843984603881836
+          "score": 0.43843960762023926
         },
         {
           "chunk_id": "karya_ch1_५",
-          "score": 0.4587031602859497
+          "score": 0.45870333909988403
         }
       ],
       "confusing_siblings_found": [],
@@ -2821,7 +2821,7 @@
           "rank": 1,
           "chroma_id": "karya_ch1_२",
           "chunk_id": "karya_ch1_२",
-          "distance": 0.33631759881973267,
+          "distance": 0.3363182544708252,
           "title": "निर्देशिकाको प्रयोग :",
           "chapter": 1,
           "clause_number": "२",
@@ -2847,7 +2847,7 @@
           "rank": 3,
           "chroma_id": "karya_ch1_४",
           "chunk_id": "karya_ch1_४",
-          "distance": 0.4375656247138977,
+          "distance": 0.4375658631324768,
           "title": "निर्देशिकाको व्याख्या :",
           "chapter": 1,
           "clause_number": "४",
@@ -2860,7 +2860,7 @@
           "rank": 4,
           "chroma_id": "karya_ch1_१",
           "chunk_id": "karya_ch1_१",
-          "distance": 0.43843984603881836,
+          "distance": 0.43843960762023926,
           "title": "संक्षिप्त नाम र प्रारम्भ :",
           "chapter": 1,
           "clause_number": "१",
@@ -2873,7 +2873,7 @@
           "rank": 5,
           "chroma_id": "karya_ch1_५",
           "chunk_id": "karya_ch1_५",
-          "distance": 0.4587031602859497,
+          "distance": 0.45870333909988403,
           "title": "बाझिएमा गर्ने :",
           "chapter": 1,
           "clause_number": "५",
@@ -2899,19 +2899,19 @@
         },
         {
           "chunk_id": "karya_ch2_९_६",
-          "score": 0.41638195514678955
+          "score": 0.41638147830963135
         },
         {
           "chunk_id": "karya_ch1_१",
-          "score": 0.43460315465927124
+          "score": 0.4346034526824951
         },
         {
           "chunk_id": "karya_ch1_४",
-          "score": 0.45243823528289795
+          "score": 0.4524388909339905
         },
         {
           "chunk_id": "karya_ch1_५",
-          "score": 0.4537298083305359
+          "score": 0.45372968912124634
         }
       ],
       "confusing_siblings_found": [],
@@ -2933,7 +2933,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_९_६",
           "chunk_id": "karya_ch2_९_६",
-          "distance": 0.41638195514678955,
+          "distance": 0.41638147830963135,
           "title": "कार्यालयहरूलाई प्राविधिक निर्देशन दिने :",
           "chapter": 2,
           "clause_number": "९",
@@ -2946,7 +2946,7 @@
           "rank": 3,
           "chroma_id": "karya_ch1_१",
           "chunk_id": "karya_ch1_१",
-          "distance": 0.43460315465927124,
+          "distance": 0.4346034526824951,
           "title": "संक्षिप्त नाम र प्रारम्भ :",
           "chapter": 1,
           "clause_number": "१",
@@ -2959,7 +2959,7 @@
           "rank": 4,
           "chroma_id": "karya_ch1_४",
           "chunk_id": "karya_ch1_४",
-          "distance": 0.45243823528289795,
+          "distance": 0.4524388909339905,
           "title": "निर्देशिकाको व्याख्या :",
           "chapter": 1,
           "clause_number": "४",
@@ -2972,7 +2972,7 @@
           "rank": 5,
           "chroma_id": "karya_ch1_५",
           "chunk_id": "karya_ch1_५",
-          "distance": 0.4537298083305359,
+          "distance": 0.45372968912124634,
           "title": "बाझिएमा गर्ने :",
           "chapter": 1,
           "clause_number": "५",
@@ -2994,15 +2994,15 @@
       "top_results": [
         {
           "chunk_id": "karya_ch1_४",
-          "score": 0.3259021043777466
+          "score": 0.32590252161026
         },
         {
           "chunk_id": "karya_ch1_७",
-          "score": 0.4264764189720154
+          "score": 0.4264763593673706
         },
         {
           "chunk_id": "karya_ch1_३",
-          "score": 0.43522948026657104
+          "score": 0.43522965908050537
         },
         {
           "chunk_id": "karya_ch1_५",
@@ -3019,7 +3019,7 @@
           "rank": 1,
           "chroma_id": "karya_ch1_४",
           "chunk_id": "karya_ch1_४",
-          "distance": 0.3259021043777466,
+          "distance": 0.32590252161026,
           "title": "निर्देशिकाको व्याख्या :",
           "chapter": 1,
           "clause_number": "४",
@@ -3032,7 +3032,7 @@
           "rank": 2,
           "chroma_id": "karya_ch1_७",
           "chunk_id": "karya_ch1_७",
-          "distance": 0.4264764189720154,
+          "distance": 0.4264763593673706,
           "title": "निर्देशिकाको पालना गर्नुपर्नेः",
           "chapter": 1,
           "clause_number": "७",
@@ -3045,7 +3045,7 @@
           "rank": 3,
           "chroma_id": "karya_ch1_३",
           "chunk_id": "karya_ch1_३",
-          "distance": 0.43522948026657104,
+          "distance": 0.43522965908050537,
           "title": "परिभाषा :",
           "chapter": 1,
           "clause_number": "३",
@@ -3093,23 +3093,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch1_५",
-          "score": 0.24188053607940674
+          "score": 0.2418804168701172
         },
         {
           "chunk_id": "karya_ch1_७",
-          "score": 0.4048866033554077
+          "score": 0.40488648414611816
         },
         {
           "chunk_id": "karya_ch1_३",
-          "score": 0.4193139672279358
+          "score": 0.4193132519721985
         },
         {
           "chunk_id": "karya_ch1_२",
-          "score": 0.43913644552230835
+          "score": 0.43913543224334717
         },
         {
           "chunk_id": "karya_ch1_४",
-          "score": 0.4454159140586853
+          "score": 0.445415198802948
         }
       ],
       "confusing_siblings_found": [],
@@ -3118,7 +3118,7 @@
           "rank": 1,
           "chroma_id": "karya_ch1_५",
           "chunk_id": "karya_ch1_५",
-          "distance": 0.24188053607940674,
+          "distance": 0.2418804168701172,
           "title": "बाझिएमा गर्ने :",
           "chapter": 1,
           "clause_number": "५",
@@ -3131,7 +3131,7 @@
           "rank": 2,
           "chroma_id": "karya_ch1_७",
           "chunk_id": "karya_ch1_७",
-          "distance": 0.4048866033554077,
+          "distance": 0.40488648414611816,
           "title": "निर्देशिकाको पालना गर्नुपर्नेः",
           "chapter": 1,
           "clause_number": "७",
@@ -3144,7 +3144,7 @@
           "rank": 3,
           "chroma_id": "karya_ch1_३",
           "chunk_id": "karya_ch1_३",
-          "distance": 0.4193139672279358,
+          "distance": 0.4193132519721985,
           "title": "परिभाषा :",
           "chapter": 1,
           "clause_number": "३",
@@ -3157,7 +3157,7 @@
           "rank": 4,
           "chroma_id": "karya_ch1_२",
           "chunk_id": "karya_ch1_२",
-          "distance": 0.43913644552230835,
+          "distance": 0.43913543224334717,
           "title": "निर्देशिकाको प्रयोग :",
           "chapter": 1,
           "clause_number": "२",
@@ -3170,7 +3170,7 @@
           "rank": 5,
           "chroma_id": "karya_ch1_४",
           "chunk_id": "karya_ch1_४",
-          "distance": 0.4454159140586853,
+          "distance": 0.445415198802948,
           "title": "निर्देशिकाको व्याख्या :",
           "chapter": 1,
           "clause_number": "४",
@@ -3192,23 +3192,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_८_१",
-          "score": 0.2982003092765808
+          "score": 0.29820042848587036
         },
         {
           "chunk_id": "karya_ch2_८",
-          "score": 0.3417562246322632
+          "score": 0.34175652265548706
         },
         {
           "chunk_id": "karya_ch2_८_४",
-          "score": 0.41313236951828003
+          "score": 0.4131324291229248
         },
         {
           "chunk_id": "karya_ch2_८_२",
-          "score": 0.4162386655807495
+          "score": 0.41623854637145996
         },
         {
           "chunk_id": "karya_ch2_८_५",
-          "score": 0.4183535575866699
+          "score": 0.41835349798202515
         }
       ],
       "confusing_siblings_found": [],
@@ -3217,7 +3217,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_८_१",
           "chunk_id": "karya_ch2_८_१",
-          "distance": 0.2982003092765808,
+          "distance": 0.29820042848587036,
           "title": "महानिर्देशकको जिम्मेवारी :",
           "chapter": 2,
           "clause_number": "८",
@@ -3230,7 +3230,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_८",
           "chunk_id": "karya_ch2_८",
-          "distance": 0.3417562246322632,
+          "distance": 0.34175652265548706,
           "title": "विभागमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3243,7 +3243,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_८_४",
           "chunk_id": "karya_ch2_८_४",
-          "distance": 0.41313236951828003,
+          "distance": 0.4131324291229248,
           "title": "निर्देशक (सवारी तथा सवारी चालक नियमन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3256,7 +3256,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_८_२",
           "chunk_id": "karya_ch2_८_२",
-          "distance": 0.4162386655807495,
+          "distance": 0.41623854637145996,
           "title": "निर्देशक (जनशक्ति व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3269,7 +3269,7 @@
           "rank": 5,
           "chroma_id": "karya_ch2_८_५",
           "chunk_id": "karya_ch2_८_५",
-          "distance": 0.4183535575866699,
+          "distance": 0.41835349798202515,
           "title": "निर्देशक (योजना, कार्यक्रम अनुगमन तथा सूचना प्रविधि शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3291,23 +3291,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_८_२",
-          "score": 0.29771989583969116
+          "score": 0.2977202534675598
         },
         {
           "chunk_id": "karya_ch2_८",
-          "score": 0.3677562475204468
+          "score": 0.3677554726600647
         },
         {
           "chunk_id": "karya_ch2_८_५",
-          "score": 0.3972700834274292
+          "score": 0.3972703814506531
         },
         {
           "chunk_id": "karya_ch2_८_४",
-          "score": 0.4018568992614746
+          "score": 0.40185612440109253
         },
         {
           "chunk_id": "karya_ch2_८_३",
-          "score": 0.4073597192764282
+          "score": 0.40735989809036255
         }
       ],
       "confusing_siblings_found": [],
@@ -3316,7 +3316,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_८_२",
           "chunk_id": "karya_ch2_८_२",
-          "distance": 0.29771989583969116,
+          "distance": 0.2977202534675598,
           "title": "निर्देशक (जनशक्ति व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3329,7 +3329,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_८",
           "chunk_id": "karya_ch2_८",
-          "distance": 0.3677562475204468,
+          "distance": 0.3677554726600647,
           "title": "विभागमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3342,7 +3342,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_८_५",
           "chunk_id": "karya_ch2_८_५",
-          "distance": 0.3972700834274292,
+          "distance": 0.3972703814506531,
           "title": "निर्देशक (योजना, कार्यक्रम अनुगमन तथा सूचना प्रविधि शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3355,7 +3355,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_८_४",
           "chunk_id": "karya_ch2_८_४",
-          "distance": 0.4018568992614746,
+          "distance": 0.40185612440109253,
           "title": "निर्देशक (सवारी तथा सवारी चालक नियमन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3368,7 +3368,7 @@
           "rank": 5,
           "chroma_id": "karya_ch2_८_३",
           "chunk_id": "karya_ch2_८_३",
-          "distance": 0.4073597192764282,
+          "distance": 0.40735989809036255,
           "title": "निर्देशक (प्रा.) (सवारी दर्ता, वर्कसप र सवारी परीक्षण व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3390,23 +3390,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_८_३",
-          "score": 0.28828203678131104
+          "score": 0.28828155994415283
         },
         {
           "chunk_id": "karya_ch2_८_४",
-          "score": 0.34416019916534424
+          "score": 0.3441593647003174
         },
         {
           "chunk_id": "karya_ch2_८",
-          "score": 0.3565272092819214
+          "score": 0.3565266728401184
         },
         {
           "chunk_id": "karya_ch5_१३_३",
-          "score": 0.40250837802886963
+          "score": 0.4025082588195801
         },
         {
           "chunk_id": "karya_ch5_१३",
-          "score": 0.4117130637168884
+          "score": 0.4117133617401123
         }
       ],
       "confusing_siblings_found": [],
@@ -3415,7 +3415,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_८_३",
           "chunk_id": "karya_ch2_८_३",
-          "distance": 0.28828203678131104,
+          "distance": 0.28828155994415283,
           "title": "निर्देशक (प्रा.) (सवारी दर्ता, वर्कसप र सवारी परीक्षण व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3428,7 +3428,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_८_४",
           "chunk_id": "karya_ch2_८_४",
-          "distance": 0.34416019916534424,
+          "distance": 0.3441593647003174,
           "title": "निर्देशक (सवारी तथा सवारी चालक नियमन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3441,7 +3441,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_८",
           "chunk_id": "karya_ch2_८",
-          "distance": 0.3565272092819214,
+          "distance": 0.3565266728401184,
           "title": "विभागमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -3454,7 +3454,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१३_३",
           "chunk_id": "karya_ch5_१३_३",
-          "distance": 0.40250837802886963,
+          "distance": 0.4025082588195801,
           "title": "सवारी दर्ता तथा नामसारी शाखामा कार्यरत फाँटवालाको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -3467,7 +3467,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१३",
           "chunk_id": "karya_ch5_१३",
-          "distance": 0.4117130637168884,
+          "distance": 0.4117133617401123,
           "title": "कार्यालयहरूमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -3489,23 +3489,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_९_२",
-          "score": 0.2496522068977356
+          "score": 0.2496519684791565
         },
         {
           "chunk_id": "karya_ch1_६",
-          "score": 0.4119446277618408
+          "score": 0.4119446873664856
         },
         {
           "chunk_id": "karya_ch3_११_५",
-          "score": 0.43206650018692017
+          "score": 0.4320666790008545
         },
         {
           "chunk_id": "karya_ch2_९",
-          "score": 0.43660271167755127
+          "score": 0.43660247325897217
         },
         {
           "chunk_id": "karya_ch3_११_१५",
-          "score": 0.44228851795196533
+          "score": 0.44228845834732056
         }
       ],
       "confusing_siblings_found": [],
@@ -3514,7 +3514,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_९_२",
           "chunk_id": "karya_ch2_९_२",
-          "distance": 0.2496522068977356,
+          "distance": 0.2496519684791565,
           "title": "सार्वजनिक सवारीको भाडादर निर्धारण तथा विवरण अद्यावधिक गर्ने सार्वजनिक सवारीको सञ्चालनमा प्रभाव पार्ने तत्त्वहरूमध्ये पेट्रोलियम पदार्थको बजार मूल्यमा भएको परिवर्तन; वार्षिक रूपमा सार्वजनिक सवारीको सञ्चालनमा प्रभाव पार्ने अन्य तत्त्वहरूको उल्लेखनीय उतारचढाव भएको देखिएमा वा नेपाल सरकारलाई भाडा समायोजन गर्न मनासिव लागी आदेश प्राप्त भएमा यातायात व्यवस्था विभागले तपसिल बमोजिमको समिति गठन गरी भाडादरको समायोजन गराउन सक्नेछ :",
           "chapter": 2,
           "clause_number": "९",
@@ -3527,7 +3527,7 @@
           "rank": 2,
           "chroma_id": "karya_ch1_६",
           "chunk_id": "karya_ch1_६",
-          "distance": 0.4119446277618408,
+          "distance": 0.4119446873664856,
           "title": "संशोधन र थपघट गर्न सकिने :",
           "chapter": 1,
           "clause_number": "६",
@@ -3540,7 +3540,7 @@
           "rank": 3,
           "chroma_id": "karya_ch3_११_५",
           "chunk_id": "karya_ch3_११_५",
-          "distance": 0.43206650018692017,
+          "distance": 0.4320666790008545,
           "title": "बाटो परिवर्तन तथा बाटो थप गर्नका लागि आवश्यक पर्ने कुराहरू",
           "chapter": 3,
           "clause_number": "११",
@@ -3553,7 +3553,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_९",
           "chunk_id": "karya_ch2_९",
-          "distance": 0.43660271167755127,
+          "distance": 0.43660247325897217,
           "title": "विभागबाट सम्पन्न गरिने कार्यको कार्यविधि एवं कार्यप्रवाह",
           "chapter": 2,
           "clause_number": "९",
@@ -3566,7 +3566,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_१५",
           "chunk_id": "karya_ch3_११_१५",
-          "distance": 0.44228851795196533,
+          "distance": 0.44228845834732056,
           "title": "यातायात क्षेत्रको अनुगमन",
           "chapter": 3,
           "clause_number": "११",
@@ -3588,7 +3588,7 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_९_३",
-          "score": 0.2327173948287964
+          "score": 0.2327173352241516
         },
         {
           "chunk_id": "karya_ch2_९",
@@ -3596,15 +3596,15 @@
         },
         {
           "chunk_id": "karya_ch5_१४_३",
-          "score": 0.4382975697517395
+          "score": 0.4382970929145813
         },
         {
           "chunk_id": "karya_ch2_९_४",
-          "score": 0.4402201771736145
+          "score": 0.4402202367782593
         },
         {
           "chunk_id": "karya_ch3_११_१",
-          "score": 0.4405425190925598
+          "score": 0.44054222106933594
         }
       ],
       "confusing_siblings_found": [],
@@ -3613,7 +3613,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_९_३",
           "chunk_id": "karya_ch2_९_३",
-          "distance": 0.2327173948287964,
+          "distance": 0.2327173352241516,
           "title": "आयात हुने एवं नेपालमै उत्पादन हुने सवारी साधन प्रदूषण मापदण्ड अनुरूप भएको प्रमाणपत्र जारी गर्ने",
           "chapter": 2,
           "clause_number": "९",
@@ -3639,7 +3639,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_३",
           "chunk_id": "karya_ch5_१४_३",
-          "distance": 0.4382975697517395,
+          "distance": 0.4382970929145813,
           "title": "सवारीको प्रदूषण परीक्षण",
           "chapter": 5,
           "clause_number": "१४",
@@ -3652,7 +3652,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_९_४",
           "chunk_id": "karya_ch2_९_४",
-          "distance": 0.4402201771736145,
+          "distance": 0.4402202367782593,
           "title": "सवारी साधन सडकमा चलाउन योग्य भएको (Road Worthiness Certificate) प्रमाणपत्र दिनेः",
           "chapter": 2,
           "clause_number": "९",
@@ -3665,7 +3665,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_१",
           "chunk_id": "karya_ch3_११_१",
-          "distance": 0.4405425190925598,
+          "distance": 0.44054222106933594,
           "title": "सवारी दर्ता सम्बन्धमा",
           "chapter": 3,
           "clause_number": "११",
@@ -3687,23 +3687,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_९_४",
-          "score": 0.24067974090576172
+          "score": 0.24067926406860352
         },
         {
           "chunk_id": "karya_ch2_९_३",
-          "score": 0.3675495386123657
+          "score": 0.3675496578216553
         },
         {
           "chunk_id": "karya_ch2_९",
-          "score": 0.37123024463653564
+          "score": 0.3712306618690491
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.3966018557548523
+          "score": 0.39660197496414185
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.39685022830963135
+          "score": 0.396850049495697
         }
       ],
       "confusing_siblings_found": [],
@@ -3712,7 +3712,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_९_४",
           "chunk_id": "karya_ch2_९_४",
-          "distance": 0.24067974090576172,
+          "distance": 0.24067926406860352,
           "title": "सवारी साधन सडकमा चलाउन योग्य भएको (Road Worthiness Certificate) प्रमाणपत्र दिनेः",
           "chapter": 2,
           "clause_number": "९",
@@ -3725,7 +3725,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_९_३",
           "chunk_id": "karya_ch2_९_३",
-          "distance": 0.3675495386123657,
+          "distance": 0.3675496578216553,
           "title": "आयात हुने एवं नेपालमै उत्पादन हुने सवारी साधन प्रदूषण मापदण्ड अनुरूप भएको प्रमाणपत्र जारी गर्ने",
           "chapter": 2,
           "clause_number": "९",
@@ -3738,7 +3738,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_९",
           "chunk_id": "karya_ch2_९",
-          "distance": 0.37123024463653564,
+          "distance": 0.3712306618690491,
           "title": "विभागबाट सम्पन्न गरिने कार्यको कार्यविधि एवं कार्यप्रवाह",
           "chapter": 2,
           "clause_number": "९",
@@ -3751,7 +3751,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.3966018557548523,
+          "distance": 0.39660197496414185,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -3764,7 +3764,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.39685022830963135,
+          "distance": 0.396850049495697,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -3786,23 +3786,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_९_५",
-          "score": 0.27885687351226807
+          "score": 0.27885639667510986
         },
         {
           "chunk_id": "karya_ch3_११_१_१",
-          "score": 0.356095552444458
+          "score": 0.3560958504676819
         },
         {
           "chunk_id": "karya_ch2_९_४",
-          "score": 0.38059937953948975
+          "score": 0.3805999159812927
         },
         {
           "chunk_id": "karya_ch2_९",
-          "score": 0.38768231868743896
+          "score": 0.38768160343170166
         },
         {
           "chunk_id": "karya_ch3_११_१",
-          "score": 0.40358567237854004
+          "score": 0.40358543395996094
         }
       ],
       "confusing_siblings_found": [],
@@ -3811,7 +3811,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_९_५",
           "chunk_id": "karya_ch2_९_५",
-          "distance": 0.27885687351226807,
+          "distance": 0.27885639667510986,
           "title": "फरक प्रकृतिका सवारी साधन दर्ता गर्न स्वीकृति दिने :",
           "chapter": 2,
           "clause_number": "९",
@@ -3824,7 +3824,7 @@
           "rank": 2,
           "chroma_id": "karya_ch3_११_१_१",
           "chunk_id": "karya_ch3_११_१_१",
-          "distance": 0.356095552444458,
+          "distance": 0.3560958504676819,
           "title": "नयाँ सवारी दर्ता गर्दा अवलम्बन गर्नुपर्ने प्रक्रिया",
           "chapter": 3,
           "clause_number": "११",
@@ -3837,7 +3837,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_९_४",
           "chunk_id": "karya_ch2_९_४",
-          "distance": 0.38059937953948975,
+          "distance": 0.3805999159812927,
           "title": "सवारी साधन सडकमा चलाउन योग्य भएको (Road Worthiness Certificate) प्रमाणपत्र दिनेः",
           "chapter": 2,
           "clause_number": "९",
@@ -3850,7 +3850,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_९",
           "chunk_id": "karya_ch2_९",
-          "distance": 0.38768231868743896,
+          "distance": 0.38768160343170166,
           "title": "विभागबाट सम्पन्न गरिने कार्यको कार्यविधि एवं कार्यप्रवाह",
           "chapter": 2,
           "clause_number": "९",
@@ -3863,7 +3863,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_१",
           "chunk_id": "karya_ch3_११_१",
-          "distance": 0.40358567237854004,
+          "distance": 0.40358543395996094,
           "title": "सवारी दर्ता सम्बन्धमा",
           "chapter": 3,
           "clause_number": "११",
@@ -3885,23 +3885,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch2_९_९",
-          "score": 0.32506126165390015
+          "score": 0.3250613212585449
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.3878467082977295
+          "score": 0.3878459334373474
         },
         {
           "chunk_id": "karya_ch2_९_१०",
-          "score": 0.4020039439201355
+          "score": 0.4020037055015564
         },
         {
           "chunk_id": "karya_ch2_९_१३",
-          "score": 0.4147212505340576
+          "score": 0.41472119092941284
         },
         {
           "chunk_id": "karya_ch5_१४_५_ख",
-          "score": 0.41586142778396606
+          "score": 0.4158611297607422
         }
       ],
       "confusing_siblings_found": [],
@@ -3910,7 +3910,7 @@
           "rank": 1,
           "chroma_id": "karya_ch2_९_९",
           "chunk_id": "karya_ch2_९_९",
-          "distance": 0.32506126165390015,
+          "distance": 0.3250613212585449,
           "title": "सवारी चालक प्रशिक्षण केन्द्रसञ्चालन गर्न अनुमतिपत्र दिने :",
           "chapter": 2,
           "clause_number": "९",
@@ -3923,7 +3923,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.3878467082977295,
+          "distance": 0.3878459334373474,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -3936,7 +3936,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_९_१०",
           "chunk_id": "karya_ch2_९_१०",
-          "distance": 0.4020039439201355,
+          "distance": 0.4020037055015564,
           "title": "सवारी चालक प्रशिक्षण केन्द्रको नवीकरणसम्बन्धी कार्यविधि",
           "chapter": 2,
           "clause_number": "९",
@@ -3949,7 +3949,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_९_१३",
           "chunk_id": "karya_ch2_९_१३",
-          "distance": 0.4147212505340576,
+          "distance": 0.41472119092941284,
           "title": "प्रशिक्षण केन्द्र वा वर्कसप वा यातायात सेवा सञ्चालन सम्बन्धी व्यवसाय दर्ता सम्बन्धमा राय प्रतिक्रिया दिने",
           "chapter": 2,
           "clause_number": "९",
@@ -3962,7 +3962,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_५_ख",
           "chunk_id": "karya_ch5_१४_५_ख",
-          "distance": 0.41586142778396606,
+          "distance": 0.4158611297607422,
           "title": "सवारी चालक अनुमतिपत्रमा वर्ग थप गर्ने",
           "chapter": 5,
           "clause_number": "१४",
@@ -3988,19 +3988,19 @@
         },
         {
           "chunk_id": "karya_ch2_९_७",
-          "score": 0.41235625743865967
+          "score": 0.412356436252594
         },
         {
           "chunk_id": "karya_ch2_९",
-          "score": 0.44824302196502686
+          "score": 0.44824284315109253
         },
         {
           "chunk_id": "karya_ch2_९_१०",
-          "score": 0.4513068199157715
+          "score": 0.4513062834739685
         },
         {
           "chunk_id": "karya_ch3_११",
-          "score": 0.4527009129524231
+          "score": 0.45270031690597534
         }
       ],
       "confusing_siblings_found": [],
@@ -4022,7 +4022,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_९_७",
           "chunk_id": "karya_ch2_९_७",
-          "distance": 0.41235625743865967,
+          "distance": 0.412356436252594,
           "title": "यातायात सेवाको नाम पञ्जीकृत गर्नेसम्बन्धी कार्यविधि",
           "chapter": 2,
           "clause_number": "९",
@@ -4035,7 +4035,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_९",
           "chunk_id": "karya_ch2_९",
-          "distance": 0.44824302196502686,
+          "distance": 0.44824284315109253,
           "title": "विभागबाट सम्पन्न गरिने कार्यको कार्यविधि एवं कार्यप्रवाह",
           "chapter": 2,
           "clause_number": "९",
@@ -4048,7 +4048,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_९_१०",
           "chunk_id": "karya_ch2_९_१०",
-          "distance": 0.4513068199157715,
+          "distance": 0.4513062834739685,
           "title": "सवारी चालक प्रशिक्षण केन्द्रको नवीकरणसम्बन्धी कार्यविधि",
           "chapter": 2,
           "clause_number": "९",
@@ -4061,7 +4061,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११",
           "chunk_id": "karya_ch3_११",
-          "distance": 0.4527009129524231,
+          "distance": 0.45270031690597534,
           "title": "यातायात व्यवस्था कार्यालय, सवारी र मोटरसाइकलबाट हुने कार्य र उक्त कार्यसम्पादन गर्ने कार्यविधि",
           "chapter": 3,
           "clause_number": "११",
@@ -4083,23 +4083,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_३",
-          "score": 0.30619585514068604
+          "score": 0.3061957359313965
         },
         {
           "chunk_id": "karya_ch3_११_३",
-          "score": 0.3323618769645691
+          "score": 0.33236169815063477
         },
         {
           "chunk_id": "karya_ch2_९_३",
-          "score": 0.3639683723449707
+          "score": 0.3639681339263916
         },
         {
           "chunk_id": "karya_ch3_११_२",
-          "score": 0.3889425992965698
+          "score": 0.38894224166870117
         },
         {
           "chunk_id": "karya_ch3_११_१_१",
-          "score": 0.3937190771102905
+          "score": 0.3937188982963562
         }
       ],
       "confusing_siblings_found": [],
@@ -4108,7 +4108,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_३",
           "chunk_id": "karya_ch5_१४_३",
-          "distance": 0.30619585514068604,
+          "distance": 0.3061957359313965,
           "title": "सवारीको प्रदूषण परीक्षण",
           "chapter": 5,
           "clause_number": "१४",
@@ -4121,7 +4121,7 @@
           "rank": 2,
           "chroma_id": "karya_ch3_११_३",
           "chunk_id": "karya_ch3_११_३",
-          "distance": 0.3323618769645691,
+          "distance": 0.33236169815063477,
           "title": "प्रदूषण परीक्षणका लागि आवश्यक पर्ने कुराहरू",
           "chapter": 3,
           "clause_number": "११",
@@ -4134,7 +4134,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_९_३",
           "chunk_id": "karya_ch2_९_३",
-          "distance": 0.3639683723449707,
+          "distance": 0.3639681339263916,
           "title": "आयात हुने एवं नेपालमै उत्पादन हुने सवारी साधन प्रदूषण मापदण्ड अनुरूप भएको प्रमाणपत्र जारी गर्ने",
           "chapter": 2,
           "clause_number": "९",
@@ -4147,7 +4147,7 @@
           "rank": 4,
           "chroma_id": "karya_ch3_११_२",
           "chunk_id": "karya_ch3_११_२",
-          "distance": 0.3889425992965698,
+          "distance": 0.38894224166870117,
           "title": "जाँचपास (प्राविधिक निरीक्षण/परीक्षण)",
           "chapter": 3,
           "clause_number": "११",
@@ -4160,7 +4160,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_१_१",
           "chunk_id": "karya_ch3_११_१_१",
-          "distance": 0.3937190771102905,
+          "distance": 0.3937188982963562,
           "title": "नयाँ सवारी दर्ता गर्दा अवलम्बन गर्नुपर्ने प्रक्रिया",
           "chapter": 3,
           "clause_number": "११",
@@ -4182,23 +4182,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_४",
-          "score": 0.3792654275894165
+          "score": 0.3792666792869568
         },
         {
           "chunk_id": "karya_ch2_९_४",
-          "score": 0.380931556224823
+          "score": 0.3809313178062439
         },
         {
           "chunk_id": "karya_ch3_११_४",
-          "score": 0.40985971689224243
+          "score": 0.40985965728759766
         },
         {
           "chunk_id": "karya_ch5_१४_४_क",
-          "score": 0.41109949350357056
+          "score": 0.41109973192214966
         },
         {
           "chunk_id": "karya_ch3_११_७",
-          "score": 0.4132780432701111
+          "score": 0.41327792406082153
         }
       ],
       "confusing_siblings_found": [],
@@ -4207,7 +4207,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_४",
           "chunk_id": "karya_ch5_१४_४",
-          "distance": 0.3792654275894165,
+          "distance": 0.3792666792869568,
           "title": "बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -4220,7 +4220,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_९_४",
           "chunk_id": "karya_ch2_९_४",
-          "distance": 0.380931556224823,
+          "distance": 0.3809313178062439,
           "title": "सवारी साधन सडकमा चलाउन योग्य भएको (Road Worthiness Certificate) प्रमाणपत्र दिनेः",
           "chapter": 2,
           "clause_number": "९",
@@ -4233,7 +4233,7 @@
           "rank": 3,
           "chroma_id": "karya_ch3_११_४",
           "chunk_id": "karya_ch3_११_४",
-          "distance": 0.40985971689224243,
+          "distance": 0.40985965728759766,
           "title": "बाटो इजाजतपत्र सम्बन्धमा",
           "chapter": 3,
           "clause_number": "११",
@@ -4246,7 +4246,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४_४_क",
           "chunk_id": "karya_ch5_१४_४_क",
-          "distance": 0.41109949350357056,
+          "distance": 0.41109973192214966,
           "title": "नयाँ बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -4259,7 +4259,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_७",
           "chunk_id": "karya_ch3_११_७",
-          "distance": 0.4132780432701111,
+          "distance": 0.41327792406082153,
           "title": "बाटो इजाजतपत्र नामसारी गर्नका लागि आवश्यक विषय",
           "chapter": 3,
           "clause_number": "११",
@@ -4281,23 +4281,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch3_११_५",
-          "score": 0.3574870824813843
+          "score": 0.35748714208602905
         },
         {
           "chunk_id": "karya_ch1_६",
-          "score": 0.3826255202293396
+          "score": 0.38262492418289185
         },
         {
           "chunk_id": "karya_ch2_९_१",
-          "score": 0.42991793155670166
+          "score": 0.42991799116134644
         },
         {
           "chunk_id": "karya_ch3_११_८",
-          "score": 0.4307873249053955
+          "score": 0.4307870864868164
         },
         {
           "chunk_id": "karya_ch3_११_६",
-          "score": 0.44172370433807373
+          "score": 0.44172346591949463
         }
       ],
       "confusing_siblings_found": [],
@@ -4306,7 +4306,7 @@
           "rank": 1,
           "chroma_id": "karya_ch3_११_५",
           "chunk_id": "karya_ch3_११_५",
-          "distance": 0.3574870824813843,
+          "distance": 0.35748714208602905,
           "title": "बाटो परिवर्तन तथा बाटो थप गर्नका लागि आवश्यक पर्ने कुराहरू",
           "chapter": 3,
           "clause_number": "११",
@@ -4319,7 +4319,7 @@
           "rank": 2,
           "chroma_id": "karya_ch1_६",
           "chunk_id": "karya_ch1_६",
-          "distance": 0.3826255202293396,
+          "distance": 0.38262492418289185,
           "title": "संशोधन र थपघट गर्न सकिने :",
           "chapter": 1,
           "clause_number": "६",
@@ -4332,7 +4332,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_९_१",
           "chunk_id": "karya_ch2_९_१",
-          "distance": 0.42991793155670166,
+          "distance": 0.42991799116134644,
           "title": "बाटो निर्धारण/कायम गर्ने",
           "chapter": 2,
           "clause_number": "९",
@@ -4345,7 +4345,7 @@
           "rank": 4,
           "chroma_id": "karya_ch3_११_८",
           "chunk_id": "karya_ch3_११_८",
-          "distance": 0.4307873249053955,
+          "distance": 0.4307870864868164,
           "title": "बाटो इजाजतपत्र नवीकरण गर्नका लागि आवश्यक पर्ने कुराहरू",
           "chapter": 3,
           "clause_number": "११",
@@ -4358,7 +4358,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_६",
           "chunk_id": "karya_ch3_११_६",
-          "distance": 0.44172370433807373,
+          "distance": 0.44172346591949463,
           "title": "बाटो इजाजतपत्र स्थगित गर्न र बाटो कट्टा गर्नका लागि आवश्यक पर्ने कुराहरू :",
           "chapter": 3,
           "clause_number": "११",
@@ -4380,23 +4380,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch3_११_६",
-          "score": 0.27115362882614136
+          "score": 0.27115321159362793
         },
         {
           "chunk_id": "karya_ch5_१४_४",
-          "score": 0.4303357005119324
+          "score": 0.43033653497695923
         },
         {
           "chunk_id": "karya_ch3_११_४",
-          "score": 0.44169509410858154
+          "score": 0.44169533252716064
         },
         {
           "chunk_id": "karya_ch3_११_७",
-          "score": 0.4483415484428406
+          "score": 0.44834136962890625
         },
         {
           "chunk_id": "karya_ch5_१४_४_क",
-          "score": 0.459391713142395
+          "score": 0.4593912959098816
         }
       ],
       "confusing_siblings_found": [],
@@ -4405,7 +4405,7 @@
           "rank": 1,
           "chroma_id": "karya_ch3_११_६",
           "chunk_id": "karya_ch3_११_६",
-          "distance": 0.27115362882614136,
+          "distance": 0.27115321159362793,
           "title": "बाटो इजाजतपत्र स्थगित गर्न र बाटो कट्टा गर्नका लागि आवश्यक पर्ने कुराहरू :",
           "chapter": 3,
           "clause_number": "११",
@@ -4418,7 +4418,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_४",
           "chunk_id": "karya_ch5_१४_४",
-          "distance": 0.4303357005119324,
+          "distance": 0.43033653497695923,
           "title": "बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -4431,7 +4431,7 @@
           "rank": 3,
           "chroma_id": "karya_ch3_११_४",
           "chunk_id": "karya_ch3_११_४",
-          "distance": 0.44169509410858154,
+          "distance": 0.44169533252716064,
           "title": "बाटो इजाजतपत्र सम्बन्धमा",
           "chapter": 3,
           "clause_number": "११",
@@ -4444,7 +4444,7 @@
           "rank": 4,
           "chroma_id": "karya_ch3_११_७",
           "chunk_id": "karya_ch3_११_७",
-          "distance": 0.4483415484428406,
+          "distance": 0.44834136962890625,
           "title": "बाटो इजाजतपत्र नामसारी गर्नका लागि आवश्यक विषय",
           "chapter": 3,
           "clause_number": "११",
@@ -4457,7 +4457,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_४_क",
           "chunk_id": "karya_ch5_१४_४_क",
-          "distance": 0.459391713142395,
+          "distance": 0.4593912959098816,
           "title": "नयाँ बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -4479,23 +4479,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch3_११_७",
-          "score": 0.3542524576187134
+          "score": 0.3542531132698059
         },
         {
           "chunk_id": "karya_ch3_११_१_८",
-          "score": 0.4120452404022217
+          "score": 0.4120457172393799
         },
         {
           "chunk_id": "karya_ch5_१४_४",
-          "score": 0.41806888580322266
+          "score": 0.41806918382644653
         },
         {
           "chunk_id": "karya_ch5_१४_४_क",
-          "score": 0.4426564574241638
+          "score": 0.4426570534706116
         },
         {
           "chunk_id": "karya_ch5_१४_१_ख",
-          "score": 0.45669859647750854
+          "score": 0.4566986560821533
         }
       ],
       "confusing_siblings_found": [],
@@ -4504,7 +4504,7 @@
           "rank": 1,
           "chroma_id": "karya_ch3_११_७",
           "chunk_id": "karya_ch3_११_७",
-          "distance": 0.3542524576187134,
+          "distance": 0.3542531132698059,
           "title": "बाटो इजाजतपत्र नामसारी गर्नका लागि आवश्यक विषय",
           "chapter": 3,
           "clause_number": "११",
@@ -4517,7 +4517,7 @@
           "rank": 2,
           "chroma_id": "karya_ch3_११_१_८",
           "chunk_id": "karya_ch3_११_१_८",
-          "distance": 0.4120452404022217,
+          "distance": 0.4120457172393799,
           "title": "सवारी नामसारी गर्दा अवलम्बनगर्नुपर्ने विषयहरू",
           "chapter": 3,
           "clause_number": "११",
@@ -4530,7 +4530,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_४",
           "chunk_id": "karya_ch5_१४_४",
-          "distance": 0.41806888580322266,
+          "distance": 0.41806918382644653,
           "title": "बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -4543,7 +4543,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४_४_क",
           "chunk_id": "karya_ch5_१४_४_क",
-          "distance": 0.4426564574241638,
+          "distance": 0.4426570534706116,
           "title": "नयाँ बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -4556,7 +4556,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_१_ख",
           "chunk_id": "karya_ch5_१४_१_ख",
-          "distance": 0.45669859647750854,
+          "distance": 0.4566986560821533,
           "title": "सवारी नामसारी",
           "chapter": 5,
           "clause_number": "१४",
@@ -4578,15 +4578,15 @@
       "top_results": [
         {
           "chunk_id": "karya_ch3_११_८",
-          "score": 0.29963791370391846
+          "score": 0.29963821172714233
         },
         {
           "chunk_id": "karya_ch5_१४_४_क",
-          "score": 0.34018242359161377
+          "score": 0.3401825428009033
         },
         {
           "chunk_id": "karya_ch5_१४_४",
-          "score": 0.3527997136116028
+          "score": 0.35279977321624756
         },
         {
           "chunk_id": "karya_ch3_११_६",
@@ -4594,7 +4594,7 @@
         },
         {
           "chunk_id": "karya_ch4_१२_१७",
-          "score": 0.3623131513595581
+          "score": 0.36231279373168945
         }
       ],
       "confusing_siblings_found": [],
@@ -4603,7 +4603,7 @@
           "rank": 1,
           "chroma_id": "karya_ch3_११_८",
           "chunk_id": "karya_ch3_११_८",
-          "distance": 0.29963791370391846,
+          "distance": 0.29963821172714233,
           "title": "बाटो इजाजतपत्र नवीकरण गर्नका लागि आवश्यक पर्ने कुराहरू",
           "chapter": 3,
           "clause_number": "११",
@@ -4616,7 +4616,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_४_क",
           "chunk_id": "karya_ch5_१४_४_क",
-          "distance": 0.34018242359161377,
+          "distance": 0.3401825428009033,
           "title": "नयाँ बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -4629,7 +4629,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_४",
           "chunk_id": "karya_ch5_१४_४",
-          "distance": 0.3527997136116028,
+          "distance": 0.35279977321624756,
           "title": "बाटो इजाजतपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -4655,7 +4655,7 @@
           "rank": 5,
           "chroma_id": "karya_ch4_१२_१७",
           "chunk_id": "karya_ch4_१२_१७",
-          "distance": 0.3623131513595581,
+          "distance": 0.36231279373168945,
           "title": "चालक अनुमतिपत्रको नवीकरण",
           "chapter": 4,
           "clause_number": "१२",
@@ -4681,7 +4681,7 @@
         },
         {
           "chunk_id": "karya_ch5_१४_१",
-          "score": 0.3625478148460388
+          "score": 0.36254799365997314
         },
         {
           "chunk_id": "karya_ch5_१४_५",
@@ -4689,11 +4689,11 @@
         },
         {
           "chunk_id": "karya_ch3_११_१_३",
-          "score": 0.3851528763771057
+          "score": 0.38515323400497437
         },
         {
           "chunk_id": "karya_ch3_११_१०",
-          "score": 0.38616639375686646
+          "score": 0.3861665725708008
         }
       ],
       "confusing_siblings_found": [],
@@ -4715,7 +4715,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_१",
           "chunk_id": "karya_ch5_१४_१",
-          "distance": 0.3625478148460388,
+          "distance": 0.36254799365997314,
           "title": "सवारी दर्ता फाँट",
           "chapter": 5,
           "clause_number": "१४",
@@ -4741,7 +4741,7 @@
           "rank": 4,
           "chroma_id": "karya_ch3_११_१_३",
           "chunk_id": "karya_ch3_११_१_३",
-          "distance": 0.3851528763771057,
+          "distance": 0.38515323400497437,
           "title": "सरुवा दर्ता गर्दा अवलम्बन गर्नुपर्ने प्रक्रिया",
           "chapter": 3,
           "clause_number": "११",
@@ -4754,7 +4754,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_१०",
           "chunk_id": "karya_ch3_११_१०",
-          "distance": 0.38616639375686646,
+          "distance": 0.3861665725708008,
           "title": "सवारी दर्ता प्रमाणपत्रको नवीकरणका लागि पेस गर्नुपर्ने कागजात",
           "chapter": 3,
           "clause_number": "११",
@@ -4776,23 +4776,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch3_११_१०",
-          "score": 0.2643285393714905
+          "score": 0.2643284201622009
         },
         {
           "chunk_id": "karya_ch5_१४_१_ग",
-          "score": 0.2955424189567566
+          "score": 0.2955423593521118
         },
         {
           "chunk_id": "karya_ch5_१४_१",
-          "score": 0.3259900212287903
+          "score": 0.32599008083343506
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.3292312026023865
+          "score": 0.3292306065559387
         },
         {
           "chunk_id": "karya_ch5_१४_१_घ",
-          "score": 0.3523353934288025
+          "score": 0.35233521461486816
         }
       ],
       "confusing_siblings_found": [],
@@ -4801,7 +4801,7 @@
           "rank": 1,
           "chroma_id": "karya_ch3_११_१०",
           "chunk_id": "karya_ch3_११_१०",
-          "distance": 0.2643285393714905,
+          "distance": 0.2643284201622009,
           "title": "सवारी दर्ता प्रमाणपत्रको नवीकरणका लागि पेस गर्नुपर्ने कागजात",
           "chapter": 3,
           "clause_number": "११",
@@ -4814,7 +4814,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_१_ग",
           "chunk_id": "karya_ch5_१४_१_ग",
-          "distance": 0.2955424189567566,
+          "distance": 0.2955423593521118,
           "title": "सवारी दर्ता प्रमाणपत्र नवीकरण",
           "chapter": 5,
           "clause_number": "१४",
@@ -4827,7 +4827,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_१",
           "chunk_id": "karya_ch5_१४_१",
-          "distance": 0.3259900212287903,
+          "distance": 0.32599008083343506,
           "title": "सवारी दर्ता फाँट",
           "chapter": 5,
           "clause_number": "१४",
@@ -4840,7 +4840,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.3292312026023865,
+          "distance": 0.3292306065559387,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -4853,7 +4853,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_१_घ",
           "chunk_id": "karya_ch5_१४_१_घ",
-          "distance": 0.3523353934288025,
+          "distance": 0.35233521461486816,
           "title": "सवारी दर्ता प्रमाणपत्रको प्रतिलिपि",
           "chapter": 5,
           "clause_number": "१४",
@@ -4875,19 +4875,19 @@
       "top_results": [
         {
           "chunk_id": "karya_ch3_११_१४",
-          "score": 0.35742151737213135
+          "score": 0.3574218153953552
         },
         {
           "chunk_id": "karya_ch2_९_५",
-          "score": 0.4314175844192505
+          "score": 0.43141716718673706
         },
         {
           "chunk_id": "karya_ch3_११_१_१",
-          "score": 0.4419146776199341
+          "score": 0.4419141411781311
         },
         {
           "chunk_id": "karya_ch3_११_१_८",
-          "score": 0.4460664987564087
+          "score": 0.44606608152389526
         },
         {
           "chunk_id": "karya_ch3_११_६",
@@ -4900,7 +4900,7 @@
           "rank": 1,
           "chroma_id": "karya_ch3_११_१४",
           "chunk_id": "karya_ch3_११_१४",
-          "distance": 0.35742151737213135,
+          "distance": 0.3574218153953552,
           "title": "सवारीको लगतकट्टा",
           "chapter": 3,
           "clause_number": "११",
@@ -4913,7 +4913,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_९_५",
           "chunk_id": "karya_ch2_९_५",
-          "distance": 0.4314175844192505,
+          "distance": 0.43141716718673706,
           "title": "फरक प्रकृतिका सवारी साधन दर्ता गर्न स्वीकृति दिने :",
           "chapter": 2,
           "clause_number": "९",
@@ -4926,7 +4926,7 @@
           "rank": 3,
           "chroma_id": "karya_ch3_११_१_१",
           "chunk_id": "karya_ch3_११_१_१",
-          "distance": 0.4419146776199341,
+          "distance": 0.4419141411781311,
           "title": "नयाँ सवारी दर्ता गर्दा अवलम्बन गर्नुपर्ने प्रक्रिया",
           "chapter": 3,
           "clause_number": "११",
@@ -4939,7 +4939,7 @@
           "rank": 4,
           "chroma_id": "karya_ch3_११_१_८",
           "chunk_id": "karya_ch3_११_१_८",
-          "distance": 0.4460664987564087,
+          "distance": 0.44606608152389526,
           "title": "सवारी नामसारी गर्दा अवलम्बनगर्नुपर्ने विषयहरू",
           "chapter": 3,
           "clause_number": "११",
@@ -4974,23 +4974,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch4_१२_२",
-          "score": 0.2814950942993164
+          "score": 0.2814951539039612
         },
         {
           "chunk_id": "karya_ch4_१२_१७",
-          "score": 0.43106967210769653
+          "score": 0.4310694932937622
         },
         {
           "chunk_id": "karya_ch4_१२_३",
-          "score": 0.44295716285705566
+          "score": 0.44295698404312134
         },
         {
           "chunk_id": "karya_ch2_९_४",
-          "score": 0.4670133590698242
+          "score": 0.46701306104660034
         },
         {
           "chunk_id": "karya_ch4_१२_१९",
-          "score": 0.471437931060791
+          "score": 0.4714379906654358
         }
       ],
       "confusing_siblings_found": [],
@@ -4999,7 +4999,7 @@
           "rank": 1,
           "chroma_id": "karya_ch4_१२_२",
           "chunk_id": "karya_ch4_१२_२",
-          "distance": 0.2814950942993164,
+          "distance": 0.2814951539039612,
           "title": "सवारी चालक अनुमतिपत्र प्राप्त गर्न दरखास्त दिने व्यक्तिको अयोग्यता",
           "chapter": 4,
           "clause_number": "१२",
@@ -5012,7 +5012,7 @@
           "rank": 2,
           "chroma_id": "karya_ch4_१२_१७",
           "chunk_id": "karya_ch4_१२_१७",
-          "distance": 0.43106967210769653,
+          "distance": 0.4310694932937622,
           "title": "चालक अनुमतिपत्रको नवीकरण",
           "chapter": 4,
           "clause_number": "१२",
@@ -5025,7 +5025,7 @@
           "rank": 3,
           "chroma_id": "karya_ch4_१२_३",
           "chunk_id": "karya_ch4_१२_३",
-          "distance": 0.44295716285705566,
+          "distance": 0.44295698404312134,
           "title": "चालक अनुमतिपत्रका लागि दरखास्त",
           "chapter": 4,
           "clause_number": "१२",
@@ -5038,7 +5038,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_९_४",
           "chunk_id": "karya_ch2_९_४",
-          "distance": 0.4670133590698242,
+          "distance": 0.46701306104660034,
           "title": "सवारी साधन सडकमा चलाउन योग्य भएको (Road Worthiness Certificate) प्रमाणपत्र दिनेः",
           "chapter": 2,
           "clause_number": "९",
@@ -5051,7 +5051,7 @@
           "rank": 5,
           "chroma_id": "karya_ch4_१२_१९",
           "chunk_id": "karya_ch4_१२_१९",
-          "distance": 0.471437931060791,
+          "distance": 0.4714379906654358,
           "title": "चालक अनुमतिपत्र खारेज गर्न सक्ने",
           "chapter": 4,
           "clause_number": "१२",
@@ -5073,23 +5073,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.31971263885498047
+          "score": 0.3197123408317566
         },
         {
           "chunk_id": "karya_ch5_१४_५_क",
-          "score": 0.3336026668548584
+          "score": 0.3336026072502136
         },
         {
           "chunk_id": "karya_ch3_११_१०",
-          "score": 0.35725176334381104
+          "score": 0.3572516441345215
         },
         {
           "chunk_id": "karya_ch5_१४",
-          "score": 0.35753530263900757
+          "score": 0.35753536224365234
         },
         {
           "chunk_id": "karya_ch3_११_१_१",
-          "score": 0.3577512502670288
+          "score": 0.3577510714530945
         }
       ],
       "confusing_siblings_found": [],
@@ -5098,7 +5098,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.31971263885498047,
+          "distance": 0.3197123408317566,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -5111,7 +5111,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_५_क",
           "chunk_id": "karya_ch5_१४_५_क",
-          "distance": 0.3336026668548584,
+          "distance": 0.3336026072502136,
           "title": "नयाँ सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -5124,7 +5124,7 @@
           "rank": 3,
           "chroma_id": "karya_ch3_११_१०",
           "chunk_id": "karya_ch3_११_१०",
-          "distance": 0.35725176334381104,
+          "distance": 0.3572516441345215,
           "title": "सवारी दर्ता प्रमाणपत्रको नवीकरणका लागि पेस गर्नुपर्ने कागजात",
           "chapter": 3,
           "clause_number": "११",
@@ -5137,7 +5137,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४",
           "chunk_id": "karya_ch5_१४",
-          "distance": 0.35753530263900757,
+          "distance": 0.35753536224365234,
           "title": "कार्यालयहरूबाट गरिने सेवाप्रवाह",
           "chapter": 5,
           "clause_number": "१४",
@@ -5150,7 +5150,7 @@
           "rank": 5,
           "chroma_id": "karya_ch3_११_१_१",
           "chunk_id": "karya_ch3_११_१_१",
-          "distance": 0.3577512502670288,
+          "distance": 0.3577510714530945,
           "title": "नयाँ सवारी दर्ता गर्दा अवलम्बन गर्नुपर्ने प्रक्रिया",
           "chapter": 3,
           "clause_number": "११",
@@ -5172,23 +5172,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch4_१२",
-          "score": 0.3631784915924072
+          "score": 0.3631781339645386
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.3715938925743103
+          "score": 0.37159407138824463
         },
         {
           "chunk_id": "karya_ch4_१२_३",
-          "score": 0.387371301651001
+          "score": 0.3873715400695801
         },
         {
           "chunk_id": "karya_ch4_१२_१८",
-          "score": 0.38856011629104614
+          "score": 0.38855981826782227
         },
         {
           "chunk_id": "karya_ch4_१२_२",
-          "score": 0.39819204807281494
+          "score": 0.39819222688674927
         }
       ],
       "confusing_siblings_found": [],
@@ -5197,7 +5197,7 @@
           "rank": 1,
           "chroma_id": "karya_ch4_१२",
           "chunk_id": "karya_ch4_१२",
-          "distance": 0.3631784915924072,
+          "distance": 0.3631781339645386,
           "title": "दरखास्त सङ्कलन र स्वीकृति",
           "chapter": 4,
           "clause_number": "१२",
@@ -5210,7 +5210,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.3715938925743103,
+          "distance": 0.37159407138824463,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -5223,7 +5223,7 @@
           "rank": 3,
           "chroma_id": "karya_ch4_१२_३",
           "chunk_id": "karya_ch4_१२_३",
-          "distance": 0.387371301651001,
+          "distance": 0.3873715400695801,
           "title": "चालक अनुमतिपत्रका लागि दरखास्त",
           "chapter": 4,
           "clause_number": "१२",
@@ -5236,7 +5236,7 @@
           "rank": 4,
           "chroma_id": "karya_ch4_१२_१८",
           "chunk_id": "karya_ch4_१२_१८",
-          "distance": 0.38856011629104614,
+          "distance": 0.38855981826782227,
           "title": "सवारी चालक अनुमतिपत्रको नेपालीकरण गर्दा निम्न लिखित आधारमा गरिनेछ",
           "chapter": 4,
           "clause_number": "१२",
@@ -5249,7 +5249,7 @@
           "rank": 5,
           "chroma_id": "karya_ch4_१२_२",
           "chunk_id": "karya_ch4_१२_२",
-          "distance": 0.39819204807281494,
+          "distance": 0.39819222688674927,
           "title": "सवारी चालक अनुमतिपत्र प्राप्त गर्न दरखास्त दिने व्यक्तिको अयोग्यता",
           "chapter": 4,
           "clause_number": "१२",
@@ -5271,23 +5271,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch4_१२",
-          "score": 0.37322020530700684
+          "score": 0.3732198476791382
         },
         {
           "chunk_id": "karya_ch4_१२_१७",
-          "score": 0.3802982568740845
+          "score": 0.38029783964157104
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.40248721837997437
+          "score": 0.4024873375892639
         },
         {
           "chunk_id": "karya_ch5_१४_५_क",
-          "score": 0.42356669902801514
+          "score": 0.4235667586326599
         },
         {
           "chunk_id": "karya_ch5_१३_७",
-          "score": 0.4370999336242676
+          "score": 0.43709897994995117
         }
       ],
       "confusing_siblings_found": [],
@@ -5296,7 +5296,7 @@
           "rank": 1,
           "chroma_id": "karya_ch4_१२",
           "chunk_id": "karya_ch4_१२",
-          "distance": 0.37322020530700684,
+          "distance": 0.3732198476791382,
           "title": "दरखास्त सङ्कलन र स्वीकृति",
           "chapter": 4,
           "clause_number": "१२",
@@ -5309,7 +5309,7 @@
           "rank": 2,
           "chroma_id": "karya_ch4_१२_१७",
           "chunk_id": "karya_ch4_१२_१७",
-          "distance": 0.3802982568740845,
+          "distance": 0.38029783964157104,
           "title": "चालक अनुमतिपत्रको नवीकरण",
           "chapter": 4,
           "clause_number": "१२",
@@ -5322,7 +5322,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.40248721837997437,
+          "distance": 0.4024873375892639,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -5335,7 +5335,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४_५_क",
           "chunk_id": "karya_ch5_१४_५_क",
-          "distance": 0.42356669902801514,
+          "distance": 0.4235667586326599,
           "title": "नयाँ सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -5348,7 +5348,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१३_७",
           "chunk_id": "karya_ch5_१३_७",
-          "distance": 0.4370999336242676,
+          "distance": 0.43709897994995117,
           "title": "चालक अनुमतिपत्र (लाइसेन्स) शाखामा कार्यरत फाँटवाला कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -5370,23 +5370,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch4_१२_९",
-          "score": 0.29521626234054565
+          "score": 0.29521650075912476
         },
         {
           "chunk_id": "karya_ch4_१२",
-          "score": 0.38330626487731934
+          "score": 0.383306086063385
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.4182005524635315
+          "score": 0.4182007312774658
         },
         {
           "chunk_id": "karya_ch4_१२_३",
-          "score": 0.4332893490791321
+          "score": 0.43328964710235596
         },
         {
           "chunk_id": "karya_ch5_१४_५_क",
-          "score": 0.4341427683830261
+          "score": 0.43414306640625
         }
       ],
       "confusing_siblings_found": [],
@@ -5395,7 +5395,7 @@
           "rank": 1,
           "chroma_id": "karya_ch4_१२_९",
           "chunk_id": "karya_ch4_१२_९",
-          "distance": 0.29521626234054565,
+          "distance": 0.29521650075912476,
           "title": "लिखित परीक्षा सञ्चालन",
           "chapter": 4,
           "clause_number": "१२",
@@ -5408,7 +5408,7 @@
           "rank": 2,
           "chroma_id": "karya_ch4_१२",
           "chunk_id": "karya_ch4_१२",
-          "distance": 0.38330626487731934,
+          "distance": 0.383306086063385,
           "title": "दरखास्त सङ्कलन र स्वीकृति",
           "chapter": 4,
           "clause_number": "१२",
@@ -5421,7 +5421,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.4182005524635315,
+          "distance": 0.4182007312774658,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -5434,7 +5434,7 @@
           "rank": 4,
           "chroma_id": "karya_ch4_१२_३",
           "chunk_id": "karya_ch4_१२_३",
-          "distance": 0.4332893490791321,
+          "distance": 0.43328964710235596,
           "title": "चालक अनुमतिपत्रका लागि दरखास्त",
           "chapter": 4,
           "clause_number": "१२",
@@ -5447,7 +5447,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_५_क",
           "chunk_id": "karya_ch5_१४_५_क",
-          "distance": 0.4341427683830261,
+          "distance": 0.43414306640625,
           "title": "नयाँ सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -5469,23 +5469,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch4_१२_९",
-          "score": 0.3664492964744568
+          "score": 0.3664495348930359
         },
         {
           "chunk_id": "karya_ch4_१२",
-          "score": 0.3868253231048584
+          "score": 0.38682490587234497
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.43171828985214233
+          "score": 0.431718111038208
         },
         {
           "chunk_id": "karya_ch4_१२_१२",
-          "score": 0.44848525524139404
+          "score": 0.44848501682281494
         },
         {
           "chunk_id": "karya_ch4_१२_२०",
-          "score": 0.45780742168426514
+          "score": 0.45780694484710693
         }
       ],
       "confusing_siblings_found": [],
@@ -5494,7 +5494,7 @@
           "rank": 1,
           "chroma_id": "karya_ch4_१२_९",
           "chunk_id": "karya_ch4_१२_९",
-          "distance": 0.3664492964744568,
+          "distance": 0.3664495348930359,
           "title": "लिखित परीक्षा सञ्चालन",
           "chapter": 4,
           "clause_number": "१२",
@@ -5507,7 +5507,7 @@
           "rank": 2,
           "chroma_id": "karya_ch4_१२",
           "chunk_id": "karya_ch4_१२",
-          "distance": 0.3868253231048584,
+          "distance": 0.38682490587234497,
           "title": "दरखास्त सङ्कलन र स्वीकृति",
           "chapter": 4,
           "clause_number": "१२",
@@ -5520,7 +5520,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.43171828985214233,
+          "distance": 0.431718111038208,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -5533,7 +5533,7 @@
           "rank": 4,
           "chroma_id": "karya_ch4_१२_१२",
           "chunk_id": "karya_ch4_१२_१२",
-          "distance": 0.44848525524139404,
+          "distance": 0.44848501682281494,
           "title": "नतिजा प्रकाशन",
           "chapter": 4,
           "clause_number": "१२",
@@ -5546,7 +5546,7 @@
           "rank": 5,
           "chroma_id": "karya_ch4_१२_२०",
           "chunk_id": "karya_ch4_१२_२०",
-          "distance": 0.45780742168426514,
+          "distance": 0.45780694484710693,
           "title": "चालक अनुमतिपत्रको प्रतिलिपि दिने",
           "chapter": 4,
           "clause_number": "१२",
@@ -5568,23 +5568,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch4_१२_१८",
-          "score": 0.31071728467941284
+          "score": 0.31071752309799194
         },
         {
           "chunk_id": "karya_ch4_१२_१८_१",
-          "score": 0.3970780372619629
+          "score": 0.39707839488983154
         },
         {
           "chunk_id": "karya_ch4_१२_१८_२",
-          "score": 0.39965128898620605
+          "score": 0.39965134859085083
         },
         {
           "chunk_id": "karya_ch2_९_३",
-          "score": 0.4043087959289551
+          "score": 0.4043092131614685
         },
         {
           "chunk_id": "karya_ch5_१४_५_ग",
-          "score": 0.41046464443206787
+          "score": 0.41046398878097534
         }
       ],
       "confusing_siblings_found": [],
@@ -5593,7 +5593,7 @@
           "rank": 1,
           "chroma_id": "karya_ch4_१२_१८",
           "chunk_id": "karya_ch4_१२_१८",
-          "distance": 0.31071728467941284,
+          "distance": 0.31071752309799194,
           "title": "सवारी चालक अनुमतिपत्रको नेपालीकरण गर्दा निम्न लिखित आधारमा गरिनेछ",
           "chapter": 4,
           "clause_number": "१२",
@@ -5606,7 +5606,7 @@
           "rank": 2,
           "chroma_id": "karya_ch4_१२_१८_१",
           "chunk_id": "karya_ch4_१२_१८_१",
-          "distance": 0.3970780372619629,
+          "distance": 0.39707839488983154,
           "title": "नेपाली नागरिकका हकमा पेस गर्नुपर्ने कागजात:",
           "chapter": 4,
           "clause_number": "१२",
@@ -5619,7 +5619,7 @@
           "rank": 3,
           "chroma_id": "karya_ch4_१२_१८_२",
           "chunk_id": "karya_ch4_१२_१८_२",
-          "distance": 0.39965128898620605,
+          "distance": 0.39965134859085083,
           "title": "विदेशी नागरिकका हकमा पेस गर्नुपर्ने कागजात",
           "chapter": 4,
           "clause_number": "१२",
@@ -5632,7 +5632,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_९_३",
           "chunk_id": "karya_ch2_९_३",
-          "distance": 0.4043087959289551,
+          "distance": 0.4043092131614685,
           "title": "आयात हुने एवं नेपालमै उत्पादन हुने सवारी साधन प्रदूषण मापदण्ड अनुरूप भएको प्रमाणपत्र जारी गर्ने",
           "chapter": 2,
           "clause_number": "९",
@@ -5645,7 +5645,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१४_५_ग",
           "chunk_id": "karya_ch5_१४_५_ग",
-          "distance": 0.41046464443206787,
+          "distance": 0.41046398878097534,
           "title": "सवारी चालक अनुमतिपत्र नवीकरण तथा प्रतिलिपि",
           "chapter": 5,
           "clause_number": "१४",
@@ -5667,23 +5667,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१३",
-          "score": 0.309670090675354
+          "score": 0.30967050790786743
         },
         {
           "chunk_id": "karya_ch3_११",
-          "score": 0.38534826040267944
+          "score": 0.3853486180305481
         },
         {
           "chunk_id": "karya_ch2_८",
-          "score": 0.38820600509643555
+          "score": 0.3882065415382385
         },
         {
           "chunk_id": "karya_ch2_८_४",
-          "score": 0.3907284140586853
+          "score": 0.3907279372215271
         },
         {
           "chunk_id": "karya_ch2_८_३",
-          "score": 0.40038496255874634
+          "score": 0.400384783744812
         }
       ],
       "confusing_siblings_found": [],
@@ -5692,7 +5692,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१३",
           "chunk_id": "karya_ch5_१३",
-          "distance": 0.309670090675354,
+          "distance": 0.30967050790786743,
           "title": "कार्यालयहरूमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -5705,7 +5705,7 @@
           "rank": 2,
           "chroma_id": "karya_ch3_११",
           "chunk_id": "karya_ch3_११",
-          "distance": 0.38534826040267944,
+          "distance": 0.3853486180305481,
           "title": "यातायात व्यवस्था कार्यालय, सवारी र मोटरसाइकलबाट हुने कार्य र उक्त कार्यसम्पादन गर्ने कार्यविधि",
           "chapter": 3,
           "clause_number": "११",
@@ -5718,7 +5718,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_८",
           "chunk_id": "karya_ch2_८",
-          "distance": 0.38820600509643555,
+          "distance": 0.3882065415382385,
           "title": "विभागमा कार्यरत कर्मचारीहरूको जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -5731,7 +5731,7 @@
           "rank": 4,
           "chroma_id": "karya_ch2_८_४",
           "chunk_id": "karya_ch2_८_४",
-          "distance": 0.3907284140586853,
+          "distance": 0.3907279372215271,
           "title": "निर्देशक (सवारी तथा सवारी चालक नियमन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -5744,7 +5744,7 @@
           "rank": 5,
           "chroma_id": "karya_ch2_८_३",
           "chunk_id": "karya_ch2_८_३",
-          "distance": 0.40038496255874634,
+          "distance": 0.400384783744812,
           "title": "निर्देशक (प्रा.) (सवारी दर्ता, वर्कसप र सवारी परीक्षण व्यवस्थापन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -5766,7 +5766,7 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१३_३",
-          "score": 0.1912490725517273
+          "score": 0.19124853610992432
         },
         {
           "chunk_id": "karya_ch5_१५_१_ग",
@@ -5774,15 +5774,15 @@
         },
         {
           "chunk_id": "karya_ch5_१३_७",
-          "score": 0.28486162424087524
+          "score": 0.2848625183105469
         },
         {
           "chunk_id": "karya_ch5_१३_४",
-          "score": 0.3070056438446045
+          "score": 0.3070058226585388
         },
         {
           "chunk_id": "karya_ch5_१५_१_छ",
-          "score": 0.3121882677078247
+          "score": 0.3121880888938904
         }
       ],
       "confusing_siblings_found": [],
@@ -5791,7 +5791,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१३_३",
           "chunk_id": "karya_ch5_१३_३",
-          "distance": 0.1912490725517273,
+          "distance": 0.19124853610992432,
           "title": "सवारी दर्ता तथा नामसारी शाखामा कार्यरत फाँटवालाको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -5817,7 +5817,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१३_७",
           "chunk_id": "karya_ch5_१३_७",
-          "distance": 0.28486162424087524,
+          "distance": 0.2848625183105469,
           "title": "चालक अनुमतिपत्र (लाइसेन्स) शाखामा कार्यरत फाँटवाला कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -5830,7 +5830,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१३_४",
           "chunk_id": "karya_ch5_१३_४",
-          "distance": 0.3070056438446045,
+          "distance": 0.3070058226585388,
           "title": "बाटो इजाजतपत्र शाखामा कार्यरत फाँटवालाको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -5843,7 +5843,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१५_१_छ",
           "chunk_id": "karya_ch5_१५_१_छ",
-          "distance": 0.3121882677078247,
+          "distance": 0.3121880888938904,
           "title": "सवारी चालक अनुमतिपत्र शाखामा कार्यरत फाँटवालाको जिम्मामा रहने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -5865,23 +5865,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१३_६",
-          "score": 0.25535959005355835
+          "score": 0.2553596496582031
         },
         {
           "chunk_id": "karya_ch2_८_७",
-          "score": 0.33280009031295776
+          "score": 0.33279961347579956
         },
         {
           "chunk_id": "karya_ch5_१५_१_च",
-          "score": 0.34462958574295044
+          "score": 0.3446301817893982
         },
         {
           "chunk_id": "karya_ch5_१५",
-          "score": 0.3632699251174927
+          "score": 0.36327028274536133
         },
         {
           "chunk_id": "karya_ch5_१५_१",
-          "score": 0.3677651286125183
+          "score": 0.36776477098464966
         }
       ],
       "confusing_siblings_found": [],
@@ -5890,7 +5890,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१३_६",
           "chunk_id": "karya_ch5_१३_६",
-          "distance": 0.25535959005355835,
+          "distance": 0.2553596496582031,
           "title": "लेखा शाखामा कार्यरत लेखा अधिकृत/लेखापाल/स.ले.पा. एवं सो शाखामा काम गर्ने अन्य कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -5903,7 +5903,7 @@
           "rank": 2,
           "chroma_id": "karya_ch2_८_७",
           "chunk_id": "karya_ch2_८_७",
-          "distance": 0.33280009031295776,
+          "distance": 0.33279961347579956,
           "title": "उपसचिव, लेखा (आर्थिक प्रशासन शाखा) को जिम्मेवारी",
           "chapter": 2,
           "clause_number": "८",
@@ -5916,7 +5916,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१५_१_च",
           "chunk_id": "karya_ch5_१५_१_च",
-          "distance": 0.34462958574295044,
+          "distance": 0.3446301817893982,
           "title": "लेखा शाखामा कार्यरत फाँटवालाको जिम्मामा रहने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -5929,7 +5929,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१५",
           "chunk_id": "karya_ch5_१५",
-          "distance": 0.3632699251174927,
+          "distance": 0.36327028274536133,
           "title": "कार्यालयको अभिलेख व्यवस्थापन",
           "chapter": 5,
           "clause_number": "१५",
@@ -5942,7 +5942,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१५_१",
           "chunk_id": "karya_ch5_१५_१",
-          "distance": 0.3677651286125183,
+          "distance": 0.36776477098464966,
           "title": "कार्यालयहरुको अभिलेख जिम्मेवारीको विवरण",
           "chapter": 5,
           "clause_number": "१५",
@@ -5964,23 +5964,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१३_८",
-          "score": 0.2403547763824463
+          "score": 0.2403552532196045
         },
         {
           "chunk_id": "karya_ch5_१३_७",
-          "score": 0.3311314582824707
+          "score": 0.33113110065460205
         },
         {
           "chunk_id": "karya_ch5_१५_१_छ",
-          "score": 0.3755091428756714
+          "score": 0.3755095601081848
         },
         {
           "chunk_id": "karya_ch5_१४_५",
-          "score": 0.3775816559791565
+          "score": 0.3775821328163147
         },
         {
           "chunk_id": "karya_ch5_१५",
-          "score": 0.38337135314941406
+          "score": 0.3833720088005066
         }
       ],
       "confusing_siblings_found": [],
@@ -5989,7 +5989,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१३_८",
           "chunk_id": "karya_ch5_१३_८",
-          "distance": 0.2403547763824463,
+          "distance": 0.2403552532196045,
           "title": "चालक अनुमतिपत्र (लाइसेन्स) शाखामा कार्यरत कम्प्यूटर अपरेटरको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -6002,7 +6002,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१३_७",
           "chunk_id": "karya_ch5_१३_७",
-          "distance": 0.3311314582824707,
+          "distance": 0.33113110065460205,
           "title": "चालक अनुमतिपत्र (लाइसेन्स) शाखामा कार्यरत फाँटवाला कर्मचारीहरूको जिम्मेवारी",
           "chapter": 5,
           "clause_number": "१३",
@@ -6015,7 +6015,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१५_१_छ",
           "chunk_id": "karya_ch5_१५_१_छ",
-          "distance": 0.3755091428756714,
+          "distance": 0.3755095601081848,
           "title": "सवारी चालक अनुमतिपत्र शाखामा कार्यरत फाँटवालाको जिम्मामा रहने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -6028,7 +6028,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१४_५",
           "chunk_id": "karya_ch5_१४_५",
-          "distance": 0.3775816559791565,
+          "distance": 0.3775821328163147,
           "title": "सवारी चालक अनुमतिपत्र",
           "chapter": 5,
           "clause_number": "१४",
@@ -6041,7 +6041,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१५",
           "chunk_id": "karya_ch5_१५",
-          "distance": 0.38337135314941406,
+          "distance": 0.3833720088005066,
           "title": "कार्यालयको अभिलेख व्यवस्थापन",
           "chapter": 5,
           "clause_number": "१५",
@@ -6063,23 +6063,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१५_१_क",
-          "score": 0.2441725730895996
+          "score": 0.24417293071746826
         },
         {
           "chunk_id": "karya_ch5_१५",
-          "score": 0.315274715423584
+          "score": 0.31527501344680786
         },
         {
           "chunk_id": "karya_ch2_१०_४",
-          "score": 0.3390228748321533
+          "score": 0.3390231132507324
         },
         {
           "chunk_id": "karya_ch5_१५_१_ख",
-          "score": 0.3414492607116699
+          "score": 0.341449499130249
         },
         {
           "chunk_id": "karya_ch2_१०_२",
-          "score": 0.34716951847076416
+          "score": 0.34716975688934326
         }
       ],
       "confusing_siblings_found": [],
@@ -6088,7 +6088,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१५_१_क",
           "chunk_id": "karya_ch5_१५_१_क",
-          "distance": 0.2441725730895996,
+          "distance": 0.24417293071746826,
           "title": "कार्यालय प्रमुखको जिम्मामा रहनुपर्ने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -6101,7 +6101,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१५",
           "chunk_id": "karya_ch5_१५",
-          "distance": 0.315274715423584,
+          "distance": 0.31527501344680786,
           "title": "कार्यालयको अभिलेख व्यवस्थापन",
           "chapter": 5,
           "clause_number": "१५",
@@ -6114,7 +6114,7 @@
           "rank": 3,
           "chroma_id": "karya_ch2_१०_४",
           "chunk_id": "karya_ch2_१०_४",
-          "distance": 0.3390228748321533,
+          "distance": 0.3390231132507324,
           "title": "निर्देशक (सवारी) को जिम्मामा रहने कागजात",
           "chapter": 2,
           "clause_number": "१०",
@@ -6127,7 +6127,7 @@
           "rank": 4,
           "chroma_id": "karya_ch5_१५_१_ख",
           "chunk_id": "karya_ch5_१५_१_ख",
-          "distance": 0.3414492607116699,
+          "distance": 0.341449499130249,
           "title": "शाखा अधिकृतको जिम्मामा रहने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -6140,7 +6140,7 @@
           "rank": 5,
           "chroma_id": "karya_ch2_१०_२",
           "chunk_id": "karya_ch2_१०_२",
-          "distance": 0.34716951847076416,
+          "distance": 0.34716975688934326,
           "title": "निर्देशक (प्रशासन) को जिम्मामा रहने कागजात",
           "chapter": 2,
           "clause_number": "१०",
@@ -6162,23 +6162,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१६_१",
-          "score": 0.2978954315185547
+          "score": 0.2978948950767517
         },
         {
           "chunk_id": "karya_ch5_१६",
-          "score": 0.40337175130844116
+          "score": 0.4033716917037964
         },
         {
           "chunk_id": "karya_ch5_१६_२",
-          "score": 0.46014106273651123
+          "score": 0.4601414203643799
         },
         {
           "chunk_id": "karya_ch4_१२_२५",
-          "score": 0.5095566511154175
+          "score": 0.5095565915107727
         },
         {
           "chunk_id": "karya_ch5_१५_१_क",
-          "score": 0.516838550567627
+          "score": 0.5168387293815613
         }
       ],
       "confusing_siblings_found": [],
@@ -6187,7 +6187,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१६_१",
           "chunk_id": "karya_ch5_१६_१",
-          "distance": 0.2978954315185547,
+          "distance": 0.2978948950767517,
           "title": "कहिल्यै नधुल्याई सुरक्षित राख्नुपर्ने कागजात",
           "chapter": 5,
           "clause_number": "१६",
@@ -6200,7 +6200,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१६",
           "chunk_id": "karya_ch5_१६",
-          "distance": 0.40337175130844116,
+          "distance": 0.4033716917037964,
           "title": "कागजात धुल्याउने सम्बन्धमा",
           "chapter": 5,
           "clause_number": "१६",
@@ -6213,7 +6213,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१६_२",
           "chunk_id": "karya_ch5_१६_२",
-          "distance": 0.46014106273651123,
+          "distance": 0.4601414203643799,
           "title": "सरकारी कागजात धुल्याउने नियमहरू, २०२७ को प्रक्रिया पुऱ्याई देहायका कागजात देहायको समय पश्चात् धुल्याउनु पर्नेछ",
           "chapter": 5,
           "clause_number": "१६",
@@ -6226,7 +6226,7 @@
           "rank": 4,
           "chroma_id": "karya_ch4_१२_२५",
           "chunk_id": "karya_ch4_१२_२५",
-          "distance": 0.5095566511154175,
+          "distance": 0.5095565915107727,
           "title": "परीक्षाका कागजात सुरक्षित राख्नुपर्ने",
           "chapter": 4,
           "clause_number": "१२",
@@ -6239,7 +6239,7 @@
           "rank": 5,
           "chroma_id": "karya_ch5_१५_१_क",
           "chunk_id": "karya_ch5_१५_१_क",
-          "distance": 0.516838550567627,
+          "distance": 0.5168387293815613,
           "title": "कार्यालय प्रमुखको जिम्मामा रहनुपर्ने कागजात",
           "chapter": 5,
           "clause_number": "१५",
@@ -6261,23 +6261,23 @@
       "top_results": [
         {
           "chunk_id": "karya_ch5_१६_२",
-          "score": 0.2577117085456848
+          "score": 0.2577124238014221
         },
         {
           "chunk_id": "karya_ch5_१६",
-          "score": 0.2993406057357788
+          "score": 0.29934048652648926
         },
         {
           "chunk_id": "karya_ch5_१६_१",
-          "score": 0.479475736618042
+          "score": 0.47947555780410767
         },
         {
           "chunk_id": "karya_ch4_१२_१८_१",
-          "score": 0.4878467917442322
+          "score": 0.48784714937210083
         },
         {
           "chunk_id": "karya_ch4_१२_१८_२",
-          "score": 0.4900001287460327
+          "score": 0.49000072479248047
         }
       ],
       "confusing_siblings_found": [],
@@ -6286,7 +6286,7 @@
           "rank": 1,
           "chroma_id": "karya_ch5_१६_२",
           "chunk_id": "karya_ch5_१६_२",
-          "distance": 0.2577117085456848,
+          "distance": 0.2577124238014221,
           "title": "सरकारी कागजात धुल्याउने नियमहरू, २०२७ को प्रक्रिया पुऱ्याई देहायका कागजात देहायको समय पश्चात् धुल्याउनु पर्नेछ",
           "chapter": 5,
           "clause_number": "१६",
@@ -6299,7 +6299,7 @@
           "rank": 2,
           "chroma_id": "karya_ch5_१६",
           "chunk_id": "karya_ch5_१६",
-          "distance": 0.2993406057357788,
+          "distance": 0.29934048652648926,
           "title": "कागजात धुल्याउने सम्बन्धमा",
           "chapter": 5,
           "clause_number": "१६",
@@ -6312,7 +6312,7 @@
           "rank": 3,
           "chroma_id": "karya_ch5_१६_१",
           "chunk_id": "karya_ch5_१६_१",
-          "distance": 0.479475736618042,
+          "distance": 0.47947555780410767,
           "title": "कहिल्यै नधुल्याई सुरक्षित राख्नुपर्ने कागजात",
           "chapter": 5,
           "clause_number": "१६",
@@ -6325,7 +6325,7 @@
           "rank": 4,
           "chroma_id": "karya_ch4_१२_१८_१",
           "chunk_id": "karya_ch4_१२_१८_१",
-          "distance": 0.4878467917442322,
+          "distance": 0.48784714937210083,
           "title": "नेपाली नागरिकका हकमा पेस गर्नुपर्ने कागजात:",
           "chapter": 4,
           "clause_number": "१२",
@@ -6338,7 +6338,7 @@
           "rank": 5,
           "chroma_id": "karya_ch4_१२_१८_२",
           "chunk_id": "karya_ch4_१२_१८_२",
-          "distance": 0.4900001287460327,
+          "distance": 0.49000072479248047,
           "title": "विदेशी नागरिकका हकमा पेस गर्नुपर्ने कागजात",
           "chapter": 4,
           "clause_number": "१२",
